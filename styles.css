@@ -319,8 +319,8 @@ html, body {
   position: absolute;
   top: 38%;
   left: 4%;
-  width: 72%;
-  max-width: 960px;
+  width: calc(92% - 210px);
+  max-width: 1020px;
   z-index: 10;
   display: flex;
   flex-direction: column;

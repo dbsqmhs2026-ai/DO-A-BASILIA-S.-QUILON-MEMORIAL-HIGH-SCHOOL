@@ -314,13 +314,13 @@ html, body {
    ============================================================================== */
 
 /* LEFT WELCOME SECTION
-   Function: Naka-position sa kaliwa — nakalapat mula dulong kaliwa (0) hanggang sa tapat ng circle badges. */
+   Function: Naka-position sa kaliwa — may malinis na margin at proporsyonadong lapad. */
 .left-welcome-section {
   position: absolute;
   top: 38%;
-  left: 0;
-  width: calc(100% - 240px);
-  max-width: 1100px;
+  left: 5%;
+  width: 52%;
+  max-width: 620px;
   z-index: 10;
   display: flex;
   flex-direction: column;
@@ -336,7 +336,7 @@ html, body {
   background: rgba(255, 255, 255, 0.65);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
-  padding: 6px 36px 6px 36px;
+  padding: 6px 36px 6px 20px;
   clip-path: polygon(0 0, 100% 0, 90% 50%, 100% 100%, 0 100%);
   border-left: 4px solid #ffffff;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
@@ -354,16 +354,14 @@ html, body {
 }
 
 /* WELCOME DESCRIPTION BOX
-   Function: Ang glassmorphic na kahon na nakadikit sa dulong kaliwa (walang space/gap sa left)
-   at umaabot pakanan patungo sa badges. */
+   Function: Magandang rounded glassmorphic card na may malinis na border sa apat na sulok. */
 .welcome-description-box {
   background: rgba(255, 255, 255, 0.55);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.7);
-  border-left: none;
-  border-radius: 0 8px 8px 0;
-  padding: 16px 24px 16px 36px;
+  border-radius: 8px;
+  padding: 18px 22px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
 }
 
@@ -393,14 +391,13 @@ html, body {
 .welcome-description-box p {
   font-family: 'Canva Sans', 'Plus Jakarta Sans', sans-serif;
   color: #000000;
-  font-size: 1.05rem;
-  font-weight: 800;        /* <<< EXTRA BOLD */
+  font-size: 1.02rem;
+  font-weight: 800;
   line-height: 1.5;
   margin: 0;
-  text-align: left;        /* <<< NATURAL LEFT ALIGNMENT */
+  text-align: left;
   letter-spacing: -0.15px;
   text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
-  word-spacing: 0.2px;
 }
 
 /* RIGHT SIDE: D-B-S-Q-M-H-S VALUES SECTION

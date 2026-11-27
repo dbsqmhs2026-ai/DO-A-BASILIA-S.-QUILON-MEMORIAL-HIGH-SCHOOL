@@ -374,17 +374,18 @@ html, body {
 
 /* WELCOME PARAGRAPH TEXT
    Function: Ang mismong welcome message text.
-   DITO NAKA-BOLD ANG TEXT:
-   - "font-weight: 700" ang code sa CSS para sa BOLD (ang normal ay 400).
+   DITO NAKALAGAY ANG FONT AT STYLE:
+   - Font na gamit: 'Canva Sans' (fallback: 'Plus Jakarta Sans')
+   - "font-weight: 700" ang code para sa BOLD (700 = Bold)
    - "text-align: justify" para pantay-pantay ang dulo sa kaliwa at kanan. */
 .welcome-description-box p {
-  font-family: 'Canva Sans', 'Plus Jakarta Sans', sans-serif; /* <<< CANVA SANS FONT */
+  font-family: 'Canva Sans', 'Plus Jakarta Sans', sans-serif; /* <<< FONT NAME: CANVA SANS */
   color: #000000;
   font-size: 1.02rem;
-  font-weight: 700;        /* <<< BOLD */
+  font-weight: 700;        /* <<< BOLD CODE (700 = Bold) */
   line-height: 1.55;
   margin: 0;
-  text-align: justify;     /* <<< PAMPANTAY SA DULO */
+  text-align: justify;     /* <<< PAMPANTAY SA DULO NG MGA LINYA */
   text-justify: inter-word;
   text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
 }

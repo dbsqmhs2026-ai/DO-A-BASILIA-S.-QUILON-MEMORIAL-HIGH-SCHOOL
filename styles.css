@@ -321,7 +321,7 @@ html, body {
   top: 38%;
   left: 5%;
   width: 66%;
-  max-width: 830px;
+  max-width: 860px;
   z-index: 10;
   display: flex;
   flex-direction: column;
@@ -362,7 +362,7 @@ html, body {
   -webkit-backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.7);
   border-radius: 8px;
-  padding: 18px 28px 18px 22px;
+  padding: 18px 45px 18px 24px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
 }
 
@@ -391,7 +391,7 @@ html, body {
   font-weight: 800;
   line-height: 1.5;
   margin: 0;
-  text-align: center;
+  text-align: left;
   letter-spacing: -0.15px;
   text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
 }
@@ -1676,8 +1676,8 @@ html, body {
   .welcome-description-box p {
     font-size: 0.92rem !important;
     font-weight: 700 !important;
-    text-align: center !important;
-    /* text-justify removed for centered text */
+    text-align: justify !important;
+    text-justify: inter-word !important;
     line-height: 1.55 !important;
     letter-spacing: 0 !important;
     white-space: normal !important;

@@ -23,7 +23,7 @@
    Function: Kinukuha ang 3 font families mula sa Google Fonts CDN.
    Ginagamit bilang fallback kung hindi nag-load ang <link> sa HTML <head>.
    ============================================================================== */
-@import url('https://fonts.googleapis.com/css2?family=Anton&family=Noto+Serif:ital,wdth,wght@0,62.5..100,400..900;1,62.5..100,400..900&family=Poppins:wght@400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Noto+Serif:ital,wdth,wght@0,62.5..100,400..900;1,62.5..100,400..900&family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap');
 
 
 /* ==============================================================================
@@ -97,11 +97,11 @@ html, body {
 
 /* INDIVIDUAL NAV LINK (<a>)
    Function: Ang styling ng bawat menu item.
-   Font: Anton (Impact style), uppercase, with text shadow para readable. */
+   Font: Inter (clean, modern) para sa nav links — uppercase, with text shadow para readable. */
 .nav-link {
   text-decoration: none;
   color: #ffffff;
-  font-family: 'Anton', 'Impact', sans-serif;
+  font-family: 'Inter', 'Anton', 'Impact', sans-serif;
   font-size: 1.15rem;
   letter-spacing: 1.5px;
   padding: 4px 10px;
@@ -384,7 +384,7 @@ html, body {
 /* WELCOME PARAGRAPH TEXT
    Function: Ang mismong welcome message text na may Canva Sans Bold look. */
 .welcome-description-box p {
-  font-family: 'Canva Sans', 'Plus Jakarta Sans', sans-serif;
+  font-family: 'Open Sans', 'Poppins', sans-serif;
   color: #000000;
   font-size: 1rem;
   font-weight: 800;
@@ -505,7 +505,7 @@ html, body {
 /* VALUE TEXT (Discipline, Brilliance, Service, etc.)
    Font: Canva Sans / Plus Jakarta Sans, mas compact na 0.98rem */
 .value-text {
-  font-family: 'Canva Sans', 'Plus Jakarta Sans', sans-serif;
+  font-family: 'Open Sans', 'Poppins', sans-serif;
   font-size: 0.98rem;
   font-weight: 800;
   color: #000000;
@@ -656,7 +656,7 @@ html, body {
 }
 
 .plain-core-values p {
-  font-family: 'Canva Sans', 'Plus Jakarta Sans', sans-serif;
+  font-family: 'Open Sans', 'Poppins', sans-serif;
   font-size: 0.95rem;
   font-weight: 700;
   color: #0f172a;
@@ -1059,7 +1059,7 @@ html, body {
 /* CONTACT LABEL (Small uppercase label: "SCHOOL ADDRESS:", "EMAIL:", etc.)
    Font: Canva Sans / Plus Jakarta Sans */
 .c-label {
-  font-family: 'Canva Sans', 'Plus Jakarta Sans', sans-serif;
+  font-family: 'Open Sans', 'Poppins', sans-serif;
   font-size: 0.72rem;
   font-weight: 700;
   text-transform: uppercase;
@@ -1070,7 +1070,7 @@ html, body {
 /* CONTACT VALUE (Bold text: Address value)
    Font: Canva Sans / Plus Jakarta Sans */
 .c-value {
-  font-family: 'Canva Sans', 'Plus Jakarta Sans', sans-serif;
+  font-family: 'Open Sans', 'Poppins', sans-serif;
   font-size: 0.92rem;
   font-weight: 800;
   color: #0f172a;
@@ -1079,7 +1079,7 @@ html, body {
 /* CONTACT LINK (Clickable: Email at Facebook links)
    Font: Canva Sans / Plus Jakarta Sans */
 .c-link {
-  font-family: 'Canva Sans', 'Plus Jakarta Sans', sans-serif;
+  font-family: 'Open Sans', 'Poppins', sans-serif;
   font-size: 0.92rem;
   font-weight: 800;
   color: #0284c7;
@@ -1481,13 +1481,13 @@ html, body {
     width: 92% !important;
     max-width: none !important;
     margin: 15px auto 30px auto !important;
-    align-items: flex-start !important;
+    align-items: center !important;
     display: flex !important;
     flex-direction: column !important;
   }
 
   .values-list {
-    align-items: flex-start !important;
+    align-items: center !important;
   }
 
   /* SVG wave line: Tinatago sa mobile */

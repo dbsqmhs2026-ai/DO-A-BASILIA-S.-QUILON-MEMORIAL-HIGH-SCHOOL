@@ -314,13 +314,13 @@ html, body {
    ============================================================================== */
 
 /* LEFT WELCOME SECTION
-   Function: Naka-position sa kaliwa — may malinis na margin at proporsyonadong lapad. */
+   Function: Naka-position sa kaliwa — WELCOME ribbon at welcome text. */
 .left-welcome-section {
   position: absolute;
   top: 38%;
   left: 5%;
-  width: 52%;
-  max-width: 620px;
+  width: 44%;
+  max-width: 520px;
   z-index: 10;
   display: flex;
   flex-direction: column;
@@ -392,11 +392,11 @@ html, body {
   font-family: 'Canva Sans', 'Plus Jakarta Sans', sans-serif;
   color: #000000;
   font-size: 1.02rem;
-  font-weight: 800;
-  line-height: 1.5;
+  font-weight: 700;
+  line-height: 1.55;
   margin: 0;
-  text-align: left;
-  letter-spacing: -0.15px;
+  text-align: justify;
+  text-justify: inter-word;
   text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
 }
 

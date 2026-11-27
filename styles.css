@@ -382,9 +382,9 @@ html, body {
 }
 
 /* WELCOME PARAGRAPH TEXT
-   Function: Ang mismong welcome message text — Inter font para sa clean, modern look. */
+   Function: Ang mismong welcome message text — Poppins font para sa clean, friendly look. */
 .welcome-description-box p {
-  font-family: 'Inter', 'Poppins', sans-serif;
+  font-family: 'Poppins', sans-serif;
   color: #000000;
   font-size: 1rem;
   font-weight: 600;

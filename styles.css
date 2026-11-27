@@ -848,22 +848,13 @@ html, body {
   overflow: hidden;
 }
 
-/* BLURRED AMBIENT BACKGROUND SA BAWAT SLIDE
-   Function: Pinupuno ang kaliwa at kanang gilid gamit ang malabong kulay ng mismong poster
-   para magmukhang widescreen banner nang hindi napuputol ang totoong larawan. */
+/* BLURRED AMBIENT BACKGROUND SA BAWAT SLIDE (Tinanggal/Nakatago na) */
 .gallery-slide-bg {
-  position: absolute;
-  inset: -20px;
-  background-size: cover;
-  background-position: center;
-  filter: blur(22px) brightness(0.92);
-  transform: scale(1.08);
-  z-index: 1;
+  display: none !important;
 }
 
 /* GALLERY SLIDE IMAGE
-   Function: Ipinapakita ang BUONG poster sa gitna nang walang cropping o distortion
-   habang nakikita mula itaas hanggang ibaba. */
+   Function: Ipinapakita ang BUONG poster sa gitna nang walang blurred background. */
 .gallery-slide-img {
   position: relative;
   z-index: 2;
@@ -874,7 +865,7 @@ html, body {
   object-fit: contain;
   display: block;
   cursor: pointer;
-  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.22);
+  box-shadow: none;
 }
 
 /* GALLERY ARROW BUTTONS (< and >)

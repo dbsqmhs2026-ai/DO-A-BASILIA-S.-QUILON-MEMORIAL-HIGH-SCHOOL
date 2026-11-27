@@ -1449,11 +1449,12 @@ html, body {
   }
 
   /* HOME VIEW: Left at Right sections na naka-stack vertically */
+  /* Welcome section: Mas malapad para halos puno ang screen */
   .left-welcome-section {
     position: relative !important;
     top: auto !important;
     left: auto !important;
-    width: 92% !important;
+    width: 96% !important;
     max-width: none !important;
     margin: 20px auto 15px auto !important;
   }

@@ -314,13 +314,13 @@ html, body {
    ============================================================================== */
 
 /* LEFT WELCOME SECTION
-   Function: Naka-position sa kaliwa — mas malawak para hindi ma-cut ang text sa kanan. */
+   Function: Naka-position sa kaliwa — sakto ang lapad para sa layout na may space sa kanan ng text. */
 .left-welcome-section {
   position: absolute;
   top: 38%;
   left: 5%;
-  width: 75%;
-  max-width: 950px;
+  width: 66%;
+  max-width: 830px;
   z-index: 10;
   display: flex;
   flex-direction: column;

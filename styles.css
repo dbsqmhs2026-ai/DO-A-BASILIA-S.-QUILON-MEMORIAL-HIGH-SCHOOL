@@ -97,11 +97,11 @@ html, body {
 
 /* INDIVIDUAL NAV LINK (<a>)
    Function: Ang styling ng bawat menu item.
-   Font: Inter (clean, modern) para sa nav links — uppercase, with text shadow para readable. */
+   Font: Anton (Impact style), uppercase, with text shadow para readable. */
 .nav-link {
   text-decoration: none;
   color: #ffffff;
-  font-family: 'Inter', 'Anton', 'Impact', sans-serif;
+  font-family: 'Anton', 'Impact', sans-serif;
   font-size: 1.15rem;
   letter-spacing: 1.5px;
   padding: 4px 10px;

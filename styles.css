@@ -23,7 +23,7 @@
    Function: Kinukuha ang 3 font families mula sa Google Fonts CDN.
    Ginagamit bilang fallback kung hindi nag-load ang <link> sa HTML <head>.
    ============================================================================== */
-@import url('https://fonts.googleapis.com/css2?family=Anton&family=Noto+Serif:ital,wdth,wght@0,62.5..100,400..900;1,62.5..100,400..900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Noto+Serif:ital,wdth,wght@0,62.5..100,400..900;1,62.5..100,400..900&family=Poppins:wght@400;500;600;700;800;900&display=swap');
 
 
 /* ==============================================================================
@@ -44,13 +44,13 @@
 /* HTML & BODY BASE STYLES
    Function: Ginagawang fullscreen ang page (100% width at height).
    overflow: hidden — Walang scrollbar sa desktop (SPA slide format).
-   font-family: Canva Sans / Plus Jakarta Sans bilang default body font.
+   font-family: Poppins bilang default body font (pinalitan ng Canva Sans / Plus Jakarta Sans).
    background: Dark blue (#0c4a6e) na lumalabas kung walang gate photo. */
 html, body {
   width: 100%;
   height: 100%;
   overflow: hidden;
-  font-family: 'Canva Sans', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   background-color: #0c4a6e;
 }
 

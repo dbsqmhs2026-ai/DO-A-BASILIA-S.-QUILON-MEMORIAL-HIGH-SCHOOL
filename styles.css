@@ -1481,13 +1481,13 @@ html, body {
     width: 92% !important;
     max-width: none !important;
     margin: 15px auto 30px auto !important;
-    align-items: center !important;
+    align-items: flex-start !important;
     display: flex !important;
     flex-direction: column !important;
   }
 
   .values-list {
-    align-items: center !important;
+    align-items: flex-start !important;
   }
 
   /* SVG wave line: Tinatago sa mobile */
@@ -1702,7 +1702,7 @@ html, body {
   }
 
   .value-item {
-    align-self: center !important;
+    align-self: flex-start !important;
   }
 
   /* Ribbon boxes: Mas mahaba para mas makita ang mga salita */

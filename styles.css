@@ -319,8 +319,8 @@ html, body {
   position: absolute;
   top: 38%;
   left: 4%;
-  width: 70%;
-  max-width: 860px;
+  width: 72%;
+  max-width: 960px;
   z-index: 10;
   display: flex;
   flex-direction: column;
@@ -398,7 +398,7 @@ html, body {
   text-align: left;        /* <<< NATURAL LEFT ALIGNMENT */
   letter-spacing: -0.15px;
   text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
-  word-spacing: 0.5px;
+  word-spacing: 0.2px;
 }
 
 /* RIGHT SIDE: D-B-S-Q-M-H-S VALUES SECTION

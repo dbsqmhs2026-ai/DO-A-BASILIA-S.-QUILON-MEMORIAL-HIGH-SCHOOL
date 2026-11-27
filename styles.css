@@ -504,7 +504,7 @@ html, body {
 }
 
 /* VALUE TEXT (Discipline, Brilliance, Service, etc.)
-   Font: Canva Sans / Plus Jakarta Sans, mas compact na 0.98rem */
+   Font: Open Sans (na may Poppins fallback), mas compact na 0.98rem */
 .value-text {
   font-family: 'Open Sans', 'Poppins', sans-serif;
   font-size: 0.98rem;
@@ -1057,8 +1057,8 @@ html, body {
   gap: 1px;
 }
 
-/* CONTACT LABEL (Small uppercase label: "SCHOOL ADDRESS:", "EMAIL:", etc.)
-   Font: Canva Sans / Plus Jakarta Sans */
+/* CONTACT LABEL (Small uppercase label)
+   Font: Open Sans / Poppins */
 .c-label {
   font-family: 'Open Sans', 'Poppins', sans-serif;
   font-size: 0.72rem;
@@ -1069,7 +1069,7 @@ html, body {
 }
 
 /* CONTACT VALUE (Bold text: Address value)
-   Font: Canva Sans / Plus Jakarta Sans */
+   Font: Open Sans / Poppins */
 .c-value {
   font-family: 'Open Sans', 'Poppins', sans-serif;
   font-size: 0.92rem;
@@ -1078,7 +1078,7 @@ html, body {
 }
 
 /* CONTACT LINK (Clickable: Email at Facebook links)
-   Font: Canva Sans / Plus Jakarta Sans */
+   Font: Open Sans / Poppins */
 .c-link {
   font-family: 'Open Sans', 'Poppins', sans-serif;
   font-size: 0.92rem;

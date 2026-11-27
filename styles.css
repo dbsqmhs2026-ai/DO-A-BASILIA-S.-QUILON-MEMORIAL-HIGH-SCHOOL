@@ -384,7 +384,7 @@ html, body {
 }
 
 /* WELCOME PARAGRAPH TEXT
-   Function: Ang mismong welcome message text — Plus Jakarta Sans ExtraBold para sa bold, impactful look. */
+   Function: Ang mismong welcome message text — naka-set sa Open Sans (at Poppins fallback) para malinaw at madaling basahin. */
 .welcome-description-box p {
   font-family: 'Open Sans', 'Poppins', sans-serif;
   color: #000000;

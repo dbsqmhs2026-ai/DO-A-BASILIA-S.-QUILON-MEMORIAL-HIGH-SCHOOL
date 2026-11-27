@@ -400,14 +400,17 @@ html, body {
 }
 
 /* RIGHT SIDE: D-B-S-Q-M-H-S VALUES SECTION
-   Function: Ang 7 ribbon values na mas compact at pinaliit ang sukat. */
+   Function: Ang 7 ribbon values na mas compact at nakapwesto sa bandang KANAN (right). */
 .right-values-section {
   position: absolute;
   top: 32%;
-  right: 5%;
-  width: 36%;
-  max-width: 370px;
+  right: 4%;
+  width: auto;
+  max-width: 320px;
   z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
 }
 
 /* SVG WAVE LINE (Connecting Visual Line)
@@ -424,23 +427,25 @@ html, body {
 }
 
 /* VALUES LIST
-   Function: Vertical na listahan ng 7 value items. */
+   Function: Vertical na listahan ng 7 value items na naka-align pakanan. */
 .values-list {
   display: flex;
   flex-direction: column;
+  align-items: flex-end;
   gap: 8px;
   position: relative;
   z-index: 2;
+  width: 100%;
 }
 
 /* VALUE ITEM (Bawat Ribbon Row)
-   Function: Naka-align sa left, hindi full-width stretch para mas maikli ang ribbon. */
+   Function: Naka-align pakanan (right side). */
 .value-item {
   display: inline-flex;
   align-items: center;
   position: relative;
   transition: transform 0.2s ease;
-  align-self: flex-start;
+  align-self: flex-end;
 }
 
 /* Function: Hover effect — umusod nang kaunti sa kanan */
@@ -1460,6 +1465,13 @@ html, body {
     width: 92% !important;
     max-width: none !important;
     margin: 15px auto 30px auto !important;
+    align-items: flex-end !important;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  .values-list {
+    align-items: flex-end !important;
   }
 
   /* SVG wave line: Tinatago sa mobile */
@@ -1655,7 +1667,7 @@ html, body {
   }
 
   .value-item {
-    align-self: center !important;
+    align-self: flex-end !important;
   }
 
   .ribbon-box {

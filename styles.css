@@ -400,13 +400,13 @@ html, body {
 }
 
 /* RIGHT SIDE: D-B-S-Q-M-H-S VALUES SECTION
-   Function: Ang 7 ribbon values na naka-position sa kanan ng screen. */
+   Function: Ang 7 ribbon values na mas compact at pinaliit ang sukat. */
 .right-values-section {
   position: absolute;
   top: 32%;
   right: 5%;
-  width: 40%;
-  max-width: 440px;
+  width: 36%;
+  max-width: 370px;
   z-index: 10;
 }
 
@@ -448,17 +448,17 @@ html, body {
 }
 
 /* CIRCLE BADGE (D, B, S, Q, M, H, S Letters)
-   Function: Ang bilog na badge na may malaking letra.
-   Font: Anton, 1.5rem, naka-center ang letra. */
+   Function: Mas compact na bilog na badge (36px sa halip na 44px).
+   Font: Anton, 1.2rem, naka-center ang letra. */
 .circle-badge {
-  width: 44px;
-  height: 44px;
+  width: 36px;
+  height: 36px;
   background: #ffffff;
   border: 2px solid #0284c7;
   border-radius: 50%;      /* Perpektong bilog */
   color: #000000;
   font-family: 'Anton', 'Impact', sans-serif;
-  font-size: 1.5rem;
+  font-size: 1.2rem;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -468,9 +468,9 @@ html, body {
 }
 
 /* RIBBON BOX (Gradient Ribbon beside Badge)
-   Function: Ang blue gradient na ribbon sa tabi ng circle badge.
+   Function: Mas slim na blue gradient ribbon sa tabi ng circle badge.
    clip-path: polygon — Ginagawang pointed ang kanang dulo (arrow shape).
-   margin-left: -16px — Nag-o-overlap sa circle badge. */
+   margin-left: -14px — Nag-o-overlap sa circle badge. */
 .ribbon-box {
   flex-grow: 1;
   background: linear-gradient(90deg, rgba(2, 132, 199, 0.88) 0%, rgba(56, 189, 248, 0.88) 100%);
@@ -478,30 +478,30 @@ html, body {
   -webkit-backdrop-filter: blur(4px);
   border: 1px solid rgba(255, 255, 255, 0.5);
   color: #000000;
-  padding: 6px 18px 6px 20px;
-  margin-left: -16px;
+  padding: 4px 14px 4px 18px;
+  margin-left: -14px;
   clip-path: polygon(0% 0%, 92% 0%, 100% 50%, 92% 100%, 0% 100%);
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
 }
 
 /* HYPHEN (Dash separator sa ribbon) */
 .hyphen {
   font-weight: 900;
-  font-size: 1.1rem;
+  font-size: 0.95rem;
   color: #000000;
 }
 
 /* VALUE TEXT (Discipline, Brilliance, Service, etc.)
-   Font: Canva Sans / Plus Jakarta Sans */
+   Font: Canva Sans / Plus Jakarta Sans, mas compact na 0.98rem */
 .value-text {
   font-family: 'Canva Sans', 'Plus Jakarta Sans', sans-serif;
-  font-size: 1.15rem;
+  font-size: 0.98rem;
   font-weight: 800;
   color: #000000;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.4px;
 }
 
 
@@ -1645,24 +1645,20 @@ html, body {
     font-size: 0.9rem !important;
   }
 
-  /* Core values ribbons: Mas maliit */
-  .value-item {
-    gap: 0;
-  }
-
+  /* Core values ribbons: Mas maliit sa phone */
   .circle-badge {
-    width: 36px !important;
-    height: 36px !important;
-    font-size: 1.15rem !important;
+    width: 30px !important;
+    height: 30px !important;
+    font-size: 1rem !important;
   }
 
   .ribbon-box {
-    padding: 5px 12px 5px 16px !important;
-    margin-left: -12px !important;
+    padding: 3px 10px 3px 14px !important;
+    margin-left: -10px !important;
   }
 
   .value-text {
-    font-size: 0.95rem !important;
+    font-size: 0.85rem !important;
   }
 
   /* Announcements: 1-column sa phone (mas mabasa ang mga larawan) */

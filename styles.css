@@ -221,37 +221,33 @@ html, body {
 }
 
 /* SCHOOL TITLE AREA
-   Function: Flex column para magkasunod ang 2 lines ng school name. */
+   Function: Container ng pangalan ng paaralan.
+   Single long line layout na pinupuno ang kahon. */
 .school-title-area {
   display: flex;
   flex-direction: column;
+  justify-content: center;
+  white-space: nowrap;
 }
 
-/* SCHOOL NAME LINE 1: "DOÑA BASILIA S. QUILON"
-   Font: Noto Serif ExtraCondensed (compressed/condensed look tulad ng Canva design)
-   font-variation-settings: 'wdth' 62.5 — Ginagawang extra-narrow ang font */
+/* SCHOOL MAIN NAME (Single Line: DOÑA BASILIA S. QUILON MEMORIAL HIGH SCHOOL)
+   Font: Noto Serif ExtraCondensed, compressed look tulad ng Canva design */
 .school-main-name {
   font-family: 'Noto Serif ExtraCondensed', 'Noto Serif', 'Times New Roman', serif;
   font-stretch: extra-condensed;
   font-variation-settings: 'wdth' 62.5;
-  font-size: 2.1rem;
+  font-size: 2.15rem;
   font-weight: 800;
   color: #000000;
-  letter-spacing: 0.5px;
-  line-height: 1.1;
+  letter-spacing: 0.8px;
+  line-height: 1.15;
+  margin: 0;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.4);
 }
 
-/* SCHOOL NAME LINE 2: "MEMORIAL HIGH SCHOOL"
-   Font: Noto Serif ExtraCondensed (same as line 1, slightly smaller) */
+/* SCHOOL NAME LINE 2 (Nakatago na dahil 1-line na ang buong school name) */
 .school-sub-name {
-  font-family: 'Noto Serif ExtraCondensed', 'Noto Serif', 'Times New Roman', serif;
-  font-stretch: extra-condensed;
-  font-variation-settings: 'wdth' 62.5;
-  font-size: 1.75rem;
-  font-weight: 800;
-  color: #000000;
-  letter-spacing: 1px;
-  line-height: 1.1;
+  display: none;
 }
 
 /* PROJECT SYSTEM TITLE (Small label text)

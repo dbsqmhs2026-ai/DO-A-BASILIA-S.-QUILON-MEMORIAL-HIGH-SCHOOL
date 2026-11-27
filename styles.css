@@ -1481,13 +1481,13 @@ html, body {
     width: 92% !important;
     max-width: none !important;
     margin: 15px auto 30px auto !important;
-    align-items: flex-end !important;
+    align-items: center !important;
     display: flex !important;
     flex-direction: column !important;
   }
 
   .values-list {
-    align-items: flex-end !important;
+    align-items: center !important;
   }
 
   /* SVG wave line: Tinatago sa mobile */
@@ -1694,7 +1694,7 @@ html, body {
     display: none !important;
   }
 
-  /* Core values ribbons: Mas maliit sa phone */
+  /* Core values ribbons: Mas maliit sa phone, naka-center */
   .circle-badge {
     width: 30px !important;
     height: 30px !important;
@@ -1702,7 +1702,7 @@ html, body {
   }
 
   .value-item {
-    align-self: flex-end !important;
+    align-self: center !important;
   }
 
   /* Ribbon boxes: Mas mahaba para mas makita ang mga salita */

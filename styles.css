@@ -319,7 +319,7 @@ html, body {
 }
 
 /* WELCOME RIBBON (Translucent Angled Banner)
-   Function: Ang malaking "WELCOME" na banner.
+   Function: Ang mas compact na "WELCOME" na banner.
    clip-path: polygon — Ginagawang pointed/angled ang kanang dulo (ribbon shape). */
 .welcome-banner {
   display: inline-block;
@@ -327,18 +327,18 @@ html, body {
   background: rgba(255, 255, 255, 0.65);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
-  padding: 8px 50px 8px 30px;
+  padding: 6px 36px 6px 20px;
   clip-path: polygon(0 0, 100% 0, 90% 50%, 100% 100%, 0 100%);
-  border-left: 5px solid #ffffff;
+  border-left: 4px solid #ffffff;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
 }
 
 /* WELCOME TEXT
-   Font: Anton (Impact style), 2.7rem, white with dark shadow. */
+   Font: Anton (Impact style), mas compact na 2.0rem size, white with dark shadow. */
 .welcome-text {
   font-family: 'Anton', 'Impact', sans-serif;
-  font-size: 2.7rem;
-  letter-spacing: 4px;
+  font-size: 2.0rem;
+  letter-spacing: 3px;
   color: #ffffff;
   text-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
   line-height: 1;

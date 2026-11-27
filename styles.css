@@ -314,13 +314,13 @@ html, body {
    ============================================================================== */
 
 /* LEFT WELCOME SECTION
-   Function: Naka-position sa kaliwa — WELCOME ribbon at welcome text. */
+   Function: Naka-position sa kaliwa — sakto ang lapad para sa 4-line Canva layout. */
 .left-welcome-section {
   position: absolute;
   top: 38%;
   left: 5%;
-  width: 53%;
-  max-width: 630px;
+  width: 62%;
+  max-width: 780px;
   z-index: 10;
   display: flex;
   flex-direction: column;
@@ -386,13 +386,18 @@ html, body {
 .welcome-description-box p {
   font-family: 'Canva Sans', 'Plus Jakarta Sans', sans-serif;
   color: #000000;
-  font-size: 0.98rem;
+  font-size: 1rem;
   font-weight: 800;
-  line-height: 1.48;
+  line-height: 1.5;
   margin: 0;
   text-align: left;
   letter-spacing: -0.15px;
   text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
+}
+
+.welcome-description-box p span {
+  display: inline-block;
+  white-space: nowrap;
 }
 
 /* RIGHT SIDE: D-B-S-Q-M-H-S VALUES SECTION
@@ -1662,12 +1667,9 @@ html, body {
     padding: 14px 16px !important;
   }
 
-  .welcome-description-box p {
-    font-size: 0.95rem !important;
-    font-weight: 800 !important;
-    text-align: left !important;
-    line-height: 1.45 !important;
-    letter-spacing: -0.15px !important;
+  .welcome-description-box p span {
+    white-space: normal !important;
+    display: inline !important;
   }
 
   /* Core values ribbons: Mas maliit sa phone */

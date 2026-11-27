@@ -781,10 +781,8 @@ html, body {
    ============================================================================== */
 
 /* GALLERY CONTAINER CARD
-   Function: Centered na glassmorphic card na may saktong laki para sa slider. */
+   Function: Transparent container — picture lang ang lumulutang nang walang puting card/background. */
 .gallery-container-card {
-  /* Widescreen slider box na kasing-laki ng sa video (97% lapad,
-     mula sa ilalim ng header hanggang sa ibaba ng screen). */
   position: absolute;
   top: 148px;
   left: 0;
@@ -792,12 +790,12 @@ html, body {
   margin: 0 auto;
   width: 97%;
   bottom: 12px;
-  background: rgba(255, 255, 255, 0.85);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.9);
-  border-radius: 10px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: none !important;
+  border-radius: 0;
+  box-shadow: none !important;
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -865,7 +863,8 @@ html, body {
   object-fit: contain;
   display: block;
   cursor: pointer;
-  box-shadow: none;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+  border-radius: 8px;
 }
 
 /* GALLERY ARROW BUTTONS (< and >)

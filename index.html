@@ -1,41 +1,41 @@
 ﻿<!-- ======================================================================
-     DOÃ‘A BASILIA S. QUILON MEMORIAL HIGH SCHOOL (DBSQMHS) - WEBSITE
+     DOÑA BASILIA S. QUILON MEMORIAL HIGH SCHOOL (DBSQMHS) - WEBSITE
      File: index.html
      Function / Purpose:
        Ito ang pangunahing HTML file ng school website.
        Naglalaman ng lahat ng structure/layout ng website
-       gamit ang Single-Page Application (SPA) format â€”
+       gamit ang Single-Page Application (SPA) format —
        ibig sabihin, isang HTML file lang pero may iba't-ibang
        "views" (tabs) na lumalabas kapag pinindot ang navigation.
 
      Mga View/Tab:
-       1. HOME â€” Welcome page na may WELCOME ribbon at D-B-S-Q-M-H-S values
-       2. ABOUT US â€” School Profile, Mission, Vision, Core Values, History
-       3. ACADEMICS â€” (Placeholder, puwedeng dagdagan)
-       4. ANNOUNCEMENTS â€” 4 na poster ng school announcements
-       5. GALLERY â€” (Placeholder, puwedeng dagdagan)
-       6. CONTACT US â€” School Address, Email, at Facebook Page
+       1. HOME — Welcome page na may WELCOME ribbon at D-B-S-Q-M-H-S values
+       2. ABOUT US — School Profile, Mission, Vision, Core Values, History
+       3. ACADEMICS — (Placeholder, puwedeng dagdagan)
+       4. ANNOUNCEMENTS — 4 na poster ng school announcements
+       5. GALLERY — (Placeholder, puwedeng dagdagan)
+       6. CONTACT US — School Address, Email, at Facebook Page
      ====================================================================== -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Character encoding: UTF-8 para sa Filipino characters tulad ng Ã‘ -->
+  <!-- Character encoding: UTF-8 para sa Filipino characters tulad ng Ñ -->
   <meta charset="UTF-8">
 
   <!-- Responsive viewport: Nag-aadjust ng layout depende sa laki ng screen (phone, tablet, laptop) -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- Title ng page na lumalabas sa browser tab -->
-  <title>Development of School Content Management System for DoÃ±a Basilia S. Quilon Memorial High School</title>
+  <title>Development of School Content Management System for Doña Basilia S. Quilon Memorial High School</title>
 
   <!-- ==============================================
        EXTERNAL FONTS (Google Fonts CDN)
        Function: Kinukuha ang mga opisyal na font mula sa Google Fonts:
-       1. Inter â€” para sa top navigation menu links (clean, modern, sleek)
-       2. Anton â€” para sa WELCOME ribbon at badges
-       3. Noto Serif (Extra Condensed) â€” para sa school name header
-       4. Poppins â€” para sa pangkalahatang body text at about section (friendly at modern)
-       5. Open Sans â€” para sa welcome box message, values text, at contact labels (malinaw at readable)
+       1. Inter — para sa top navigation menu links (clean, modern, sleek)
+       2. Anton — para sa WELCOME ribbon at badges
+       3. Noto Serif (Extra Condensed) — para sa school name header
+       4. Poppins — para sa pangkalahatang body text at about section (friendly at modern)
+       5. Open Sans — para sa welcome box message, values text, at contact labels (malinaw at readable)
        ============================================== -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,15 +44,15 @@
   <!-- ==============================================
        FONT AWESOME ICONS (CDN)
        Function: Nagbibigay ng mga icon tulad ng:
-       - fa-location-dot (ðŸ“ para sa address)
-       - fa-envelope (âœ‰ï¸ para sa email)
-       - fa-facebook-f (ðŸ“˜ para sa Facebook page)
+       - fa-location-dot (pin icon para sa address)
+       - fa-envelope (email icon)
+       - fa-facebook-f (Facebook icon)
        ============================================== -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
   <!-- ==============================================
        CUSTOM STYLESHEET (Local CSS File)
-       Function: Lahat ng styling/design ng website â€”
+       Function: Lahat ng styling/design ng website —
        kulay, laki ng text, layout, responsive design, animations
        ?v= parameter: Cache buster para ma-refresh agad sa browser
        ============================================== -->
@@ -112,14 +112,14 @@
       <!-- BACKGROUND IMAGE (School Gate Photo)
            Function: Full-screen na background image ng harapan ng paaralan.
            Naka-object-fit: cover para pumuno ng buong screen nang walang distortion. -->
-      <img src="assets/school_gate_full.jpg?v=20261127_bg_blurred" alt="DoÃ±a Basilia S. Quilon Memorial High School Gate" class="bg-gate">
+      <img src="assets/school_gate_full.jpg?v=20261127_bg_blurred" alt="Doña Basilia S. Quilon Memorial High School Gate" class="bg-gate">
 
       <!-- ==========================================================
            HEADER SECTION (Logo + School Name)
            Function: Ang glassmorphic (frosted glass effect) na header
            na naglalaman ng:
            1. School logo (overlapping sa kaliwa)
-           2. School name: "DOÃ‘A BASILIA S. QUILON" at "MEMORIAL HIGH SCHOOL"
+           2. School name: "DOÑA BASILIA S. QUILON" at "MEMORIAL HIGH SCHOOL"
            Palaging visible ito sa lahat ng views/tabs.
            ========================================================== -->
       <div class="header-container-wrapper">
@@ -135,7 +135,7 @@
           <div class="school-title-area">
             <!-- School Name: 1 line sa desktop, 2 balanced lines sa mobile via span -->
             <h1 class="school-main-name">
-              <span class="title-part-1">DOÃ‘A BASILIA S. QUILON</span>
+              <span class="title-part-1">DOÑA BASILIA S. QUILON</span>
               <span class="title-part-2">MEMORIAL HIGH SCHOOL</span>
             </h1>
           </div>
@@ -199,7 +199,7 @@
             <div class="value-item">
               <div class="circle-badge">D</div>
               <div class="ribbon-box">
-                <span class="hyphen">â€“</span>
+                <span class="hyphen">–</span>
                 <span class="value-text">Discipline</span>
               </div>
             </div>
@@ -208,7 +208,7 @@
             <div class="value-item">
               <div class="circle-badge">B</div>
               <div class="ribbon-box">
-                <span class="hyphen">â€“</span>
+                <span class="hyphen">–</span>
                 <span class="value-text">Brilliance</span>
               </div>
             </div>
@@ -217,7 +217,7 @@
             <div class="value-item">
               <div class="circle-badge">S</div>
               <div class="ribbon-box">
-                <span class="hyphen">â€“</span>
+                <span class="hyphen">–</span>
                 <span class="value-text">Service</span>
               </div>
             </div>
@@ -226,7 +226,7 @@
             <div class="value-item">
               <div class="circle-badge">Q</div>
               <div class="ribbon-box">
-                <span class="hyphen">â€“</span>
+                <span class="hyphen">–</span>
                 <span class="value-text">Quality</span>
               </div>
             </div>
@@ -235,7 +235,7 @@
             <div class="value-item">
               <div class="circle-badge">M</div>
               <div class="ribbon-box">
-                <span class="hyphen">â€“</span>
+                <span class="hyphen">–</span>
                 <span class="value-text">Motivation</span>
               </div>
             </div>
@@ -244,7 +244,7 @@
             <div class="value-item">
               <div class="circle-badge">H</div>
               <div class="ribbon-box">
-                <span class="hyphen">â€“</span>
+                <span class="hyphen">–</span>
                 <span class="value-text">Honesty</span>
               </div>
             </div>
@@ -253,7 +253,7 @@
             <div class="value-item">
               <div class="circle-badge">S</div>
               <div class="ribbon-box">
-                <span class="hyphen">â€“</span>
+                <span class="hyphen">–</span>
                 <span class="value-text">Success</span>
               </div>
             </div>
@@ -265,11 +265,11 @@
            VIEW 2: ABOUT US
            Function: Nagpapakita ng impormasyon tungkol sa paaralan.
            Naglalaman ng:
-           1. School Profile â€” Maikling paglalarawan ng DBSQMHS
-           2. Mission â€” Ang misyon ng DepEd at paaralan
-           3. Vision â€” Ang pangarap ng DepEd para sa mga Pilipino
-           4. Core Values â€” Maka-Diyos, Makatao, Makakalikasan, Makabansa
-           5. History â€” Kasaysayan ng pagkakatatag ng paaralan
+           1. School Profile — Maikling paglalarawan ng DBSQMHS
+           2. Mission — Ang misyon ng DepEd at paaralan
+           3. Vision — Ang pangarap ng DepEd para sa mga Pilipino
+           4. Core Values — Maka-Diyos, Makatao, Makakalikasan, Makabansa
+           5. History — Kasaysayan ng pagkakatatag ng paaralan
            ========================================================== -->
       <div class="page-view" id="about-view">
 
@@ -284,7 +284,7 @@
             <div class="about-block profile-block">
               <h3 class="about-section-heading">School Profile</h3>
               <p class="profile-lead">
-                DoÃ±a Basilia S. Quilon Memorial High School is a public secondary educational institution dedicated to providing quality education, promoting academic excellence, and developing students' knowledge, skills, and values through effective teaching and learning.
+                Doña Basilia S. Quilon Memorial High School is a public secondary educational institution dedicated to providing quality education, promoting academic excellence, and developing students' knowledge, skills, and values through effective teaching and learning.
               </p>
             </div>
 
@@ -339,22 +339,22 @@
                   It was because of the benevolence of the Quilon brothers namely: Cesar, Dr. Augusto efforts of a few head starters... this school was started.
                 </p>
                 <p>
-                  DoÃ±a Basilia S. Quilon Memorial High School (formerly Bagong Sirang High School) is an extension school of Curry High School now Altamarino-Clasio High School for the past eight school years, from 2004 to 2012. It is named after the late DoÃ±a Basilia Salva Quilon, site donor and a native of Bagong Sirang.
+                  Doña Basilia S. Quilon Memorial High School (formerly Bagong Sirang High School) is an extension school of Curry High School now Altamarino-Clasio High School for the past eight school years, from 2004 to 2012. It is named after the late Doña Basilia Salva Quilon, site donor and a native of Bagong Sirang.
                 </p>
                 <p>
                   Putting up a public secondary school in a barangay is not easy. It is hard and a challenging job which requires a combination of different virtues to anyone who is dreaming to have it. But for <strong>Mr. Edmundo B. Aladano</strong>, who wishes and aims NOTHING BUT TO HELP uplift his barangay folks who are financially unstable and less fortunate - the impossible dream of bringing education near them is NOT IMPOSSIBLE. For him it is a Godly mission. And he is right, because when he presented his idea of putting up a high school in his own barangay during the 36th Commencement Exercises of Bagong Sirang Elementary School where he was invited to speak with the late <strong>Brgy. Captain Salvador C. Borbe</strong> together with <strong>Mr. Pedro T. Bustarga</strong> the school head of Bagong Sirang Elementary School and with almost 100% parents in attendance during the said occasion all had unanimously, excitedly and happily agreed and approved his idea. Happiness and feelings of hope were seen on their faces.
                 </p>
                 <p>
-                  The incident of opening and airing the idea of putting up a high school was again repeated during the barangay assembly on May 2004 with <strong>Mayor Tomas P. Bongalonta Jr.</strong> who happened to be the guest speaker of the said assembly. Upon knowing the plan of Mr. Edmundo B. Aladano, the good Mayor immediately approved the plan of having or putting up a high school in Bagong Sirang and he also promised support upon approval by then Schools Division Superintendent <strong>Dr. Lucita L. AÃ±o</strong>.
+                  The incident of opening and airing the idea of putting up a high school was again repeated during the barangay assembly on May 2004 with <strong>Mayor Tomas P. Bongalonta Jr.</strong> who happened to be the guest speaker of the said assembly. Upon knowing the plan of Mr. Edmundo B. Aladano, the good Mayor immediately approved the plan of having or putting up a high school in Bagong Sirang and he also promised support upon approval by then Schools Division Superintendent <strong>Dr. Lucita L. Año</strong>.
                 </p>
                 <p>
-                  Mr. Aladano begun to visit and invite every family in Bagong Sirang including the nearby barangays whom he knew had incoming first year high school students, hence, enrolment for the school year 2004-2005 was successfully done. Thus, the birth of <strong>DoÃ±a Basilia S. Quilon Memorial High School</strong>.
+                  Mr. Aladano begun to visit and invite every family in Bagong Sirang including the nearby barangays whom he knew had incoming first year high school students, hence, enrolment for the school year 2004-2005 was successfully done. Thus, the birth of <strong>Doña Basilia S. Quilon Memorial High School</strong>.
                 </p>
                 <!-- Closing/Conclusion Paragraph
                      Function: Naka-highlight na summary ng kasaysayan
                      na may italic styling at blue left border -->
                 <p class="history-conclusion">
-                  It was through the significant efforts of these benevolent leaders that DoÃ±a Basilia S. Quilon Memorial High School has made it possible to be where it is now. Each year brings out a new phase of improvement with the thought of adhering to the vision and mission of the DepEd and always with the hope of molding the youth for the nation's progress.
+                  It was through the significant efforts of these benevolent leaders that Doña Basilia S. Quilon Memorial High School has made it possible to be where it is now. Each year brings out a new phase of improvement with the thought of adhering to the vision and mission of the DepEd and always with the hope of molding the youth for the nation's progress.
                 </p>
               </div>
             </div>
@@ -851,9 +851,9 @@
            CONTACTS (from user):
            1. School Address: Bagong Sirang, Pili Camarines Sur
            2. Email: 309719@deped.gov.ph
-           3. Facebook Page: DoÃ±a Basilia S. Quilon Memorial High School - 309719
+           3. Facebook Page: Doña Basilia S. Quilon Memorial High School - 309719
            
-           WALANG send message form â€” per request ng user.
+           WALANG send message form — per request ng user.
            ========================================================== -->
       <div class="page-view" id="contact-view">
 
@@ -865,7 +865,7 @@
             
             <!-- CONTACT CARD SIMPLE
                  Function: Ang simple na wrapper ng 3 contact items.
-                 Walang form, walang extra sections â€” contacts lang. -->
+                 Walang form, walang extra sections — contacts lang. -->
             <div class="contact-card-simple">
 
               <!-- CONTACTS HEADING
@@ -877,7 +877,7 @@
               <div class="contact-cards-stack">
 
                 <!-- CONTACT INFO CARD 1: School Address
-                     Icon: fa-location-dot (ðŸ“ pin marker)
+                     Icon: fa-location-dot (pin marker)
                      Function: Ipinapakita ang physical address ng paaralan -->
                 <div class="c-info-card">
                   <div class="c-card-icon"><i class="fa-solid fa-location-dot"></i></div>
@@ -888,7 +888,7 @@
                 </div>
 
                 <!-- CONTACT INFO CARD 2: Email Address
-                     Icon: fa-envelope (âœ‰ï¸ mail icon)
+                     Icon: fa-envelope (mail icon)
                      Function: Clickable mailto link na magbubukas ng email client -->
                 <div class="c-info-card">
                   <div class="c-card-icon"><i class="fa-solid fa-envelope"></i></div>
@@ -899,7 +899,7 @@
                 </div>
 
                 <!-- CONTACT INFO CARD 3: Facebook Page
-                     Icon: fa-facebook-f (ðŸ“˜ FB logo, puti sa blue circle)
+                     Icon: fa-facebook-f (FB logo, puti sa blue circle)
                      Function: Clickable link papunta sa opisyal na FB page ng DBSQMHS
                      target="_blank": Nagbubukas sa bagong tab
                      rel="noopener": Security measure para sa external links -->
@@ -907,7 +907,7 @@
                   <div class="c-card-icon fb-icon"><i class="fa-brands fa-facebook-f"></i></div>
                   <div class="c-card-content">
                     <span class="c-label">Facebook Page:</span>
-                    <a href="https://www.facebook.com/DBSQMHS309719" target="_blank" rel="noopener" class="c-link">DoÃ±a Basilia S. Quilon Memorial High School - 309719</a>
+                    <a href="https://www.facebook.com/DBSQMHS309719" target="_blank" rel="noopener" class="c-link">Doña Basilia S. Quilon Memorial High School - 309719</a>
                   </div>
                 </div>
               </div>

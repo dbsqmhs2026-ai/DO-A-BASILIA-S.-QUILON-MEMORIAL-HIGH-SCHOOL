@@ -742,6 +742,18 @@ html, body {
   border-top-right-radius: 12px;
 }
 
+.faculty-photo-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0c4a6e 0%, #0369a1 100%);
+}
+
+.faculty-placeholder-icon {
+  font-size: 3.5rem;
+  color: rgba(255, 255, 255, 0.45);
+}
+
 .faculty-photo {
   width: 100%;
   height: 100%;

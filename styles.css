@@ -11,19 +11,21 @@
      - Poster lightbox modal styling
      - Mobile hamburger menu drawer
 
-   FONTS USED:
-     1. Anton — navigation, headings, badges, WELCOME ribbon
-     2. Noto Serif ExtraCondensed — school name header
-     3. Canva Sans / Plus Jakarta Sans — body text, paragraphs, labels
+   FONTS USED (MGA OPISYAL NA FONT):
+     1. Inter — Para sa navigation menu links sa itaas (malinis, moderno, at sleek)
+     2. Anton — Para sa WELCOME ribbon banner, section badges, at headings
+     3. Noto Serif ExtraCondensed — Para sa opisyal na pangalan ng paaralan (formal at elegant)
+     4. Poppins — Para sa pangkalahatang body text at About Us lead text (bilog, magiliw, school-friendly)
+     5. Open Sans — Para sa welcome description box, values ribbons text, at contact details (malinaw at madaling basahin)
    ============================================================================== */
 
 
 /* ==============================================================================
    SECTION 1: GOOGLE FONTS IMPORT (Backup/Fallback)
-   Function: Kinukuha ang 3 font families mula sa Google Fonts CDN.
+   Function: Kinukuha ang mga font families (Anton, Inter, Noto Serif, Open Sans, Poppins) mula sa Google Fonts CDN.
    Ginagamit bilang fallback kung hindi nag-load ang <link> sa HTML <head>.
    ============================================================================== */
-@import url('https://fonts.googleapis.com/css2?family=Anton&family=Noto+Serif:ital,wdth,wght@0,62.5..100,400..900;1,62.5..100,400..900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Noto+Serif:ital,wdth,wght@0,62.5..100,400..900;1,62.5..100,400..900&family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap');
 
 
 /* ==============================================================================
@@ -44,13 +46,13 @@
 /* HTML & BODY BASE STYLES
    Function: Ginagawang fullscreen ang page (100% width at height).
    overflow: hidden — Walang scrollbar sa desktop (SPA slide format).
-   font-family: Canva Sans / Plus Jakarta Sans bilang default body font.
+   font-family: Poppins bilang default body font (moderno at school-friendly).
    background: Dark blue (#0c4a6e) na lumalabas kung walang gate photo. */
 html, body {
   width: 100%;
   height: 100%;
   overflow: hidden;
-  font-family: 'Canva Sans', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   background-color: #0c4a6e;
 }
 
@@ -97,12 +99,12 @@ html, body {
 
 /* INDIVIDUAL NAV LINK (<a>)
    Function: Ang styling ng bawat menu item.
-   Font: Anton (Impact style), uppercase, with text shadow para readable. */
+   Font: Inter (clean, modern) para sa nav links — uppercase, may letter spacing. */
 .nav-link {
   text-decoration: none;
   color: #ffffff;
-  font-family: 'Anton', 'Impact', sans-serif;
-  font-size: 1.15rem;
+  font-family: 'Inter', sans-serif;
+  font-size: 1.0rem;
   letter-spacing: 1.5px;
   padding: 4px 10px;
   text-transform: uppercase;
@@ -180,13 +182,14 @@ html, body {
    ============================================================================== */
 
 /* HEADER CONTAINER WRAPPER
-   Function: Flex container na nag-aarrange ng logo at glass box horizontally. */
+   Function: Flex container na nag-aarrange ng logo at glass box horizontally.
+   Malawak para magkasya ang buong mahabang pangalan ng paaralan. */
 .header-container-wrapper {
   position: absolute;
   top: 48px;
-  left: 5%;
-  width: 88%;
-  max-width: 950px;
+  left: 4%;
+  width: 92%;
+  max-width: 1050px;
   z-index: 20;
   display: flex;
   align-items: center;
@@ -221,37 +224,41 @@ html, body {
 }
 
 /* SCHOOL TITLE AREA
-   Function: Flex column para magkasunod ang 2 lines ng school name. */
+   Function: Container ng pangalan ng paaralan.
+   Single long line layout na pinupuno ang kahon. */
 .school-title-area {
   display: flex;
   flex-direction: column;
+  justify-content: center;
 }
 
-/* SCHOOL NAME LINE 1: "DOÑA BASILIA S. QUILON"
-   Font: Noto Serif ExtraCondensed (compressed/condensed look tulad ng Canva design)
-   font-variation-settings: 'wdth' 62.5 — Ginagawang extra-narrow ang font */
+/* SCHOOL MAIN NAME (DOÑA BASILIA S. QUILON MEMORIAL HIGH SCHOOL)
+   Font: Noto Serif ExtraCondensed, compressed look tulad ng Canva design */
 .school-main-name {
   font-family: 'Noto Serif ExtraCondensed', 'Noto Serif', 'Times New Roman', serif;
   font-stretch: extra-condensed;
   font-variation-settings: 'wdth' 62.5;
-  font-size: 2.1rem;
+  font-size: clamp(1.1rem, 2.1vw, 2.05rem);
   font-weight: 800;
   color: #000000;
-  letter-spacing: 0.5px;
-  line-height: 1.1;
+  letter-spacing: 0.6px;
+  line-height: 1.2;
+  margin: 0;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.4);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35em;
 }
 
-/* SCHOOL NAME LINE 2: "MEMORIAL HIGH SCHOOL"
-   Font: Noto Serif ExtraCondensed (same as line 1, slightly smaller) */
+.school-main-name span {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+/* SCHOOL NAME LINE 2 (Nakatago na dahil 1-line na ang buong school name) */
 .school-sub-name {
-  font-family: 'Noto Serif ExtraCondensed', 'Noto Serif', 'Times New Roman', serif;
-  font-stretch: extra-condensed;
-  font-variation-settings: 'wdth' 62.5;
-  font-size: 1.75rem;
-  font-weight: 800;
-  color: #000000;
-  letter-spacing: 1px;
-  line-height: 1.1;
+  display: none;
 }
 
 /* PROJECT SYSTEM TITLE (Small label text)
@@ -309,13 +316,13 @@ html, body {
    ============================================================================== */
 
 /* LEFT WELCOME SECTION
-   Function: Naka-position sa kaliwa — WELCOME ribbon at welcome text. */
+   Function: Naka-position sa kaliwa — sakto ang lapad para sa layout na may space sa kanan ng text. */
 .left-welcome-section {
   position: absolute;
   top: 38%;
   left: 5%;
-  width: 44%;
-  max-width: 520px;
+  width: 66%;
+  max-width: 860px;
   z-index: 10;
   display: flex;
   flex-direction: column;
@@ -323,7 +330,7 @@ html, body {
 }
 
 /* WELCOME RIBBON (Translucent Angled Banner)
-   Function: Ang malaking "WELCOME" na banner.
+   Function: Ang mas compact na "WELCOME" na banner.
    clip-path: polygon — Ginagawang pointed/angled ang kanang dulo (ribbon shape). */
 .welcome-banner {
   display: inline-block;
@@ -331,32 +338,32 @@ html, body {
   background: rgba(255, 255, 255, 0.65);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
-  padding: 8px 50px 8px 30px;
+  padding: 6px 36px 6px 20px;
   clip-path: polygon(0 0, 100% 0, 90% 50%, 100% 100%, 0 100%);
-  border-left: 5px solid #ffffff;
+  border-left: 4px solid #ffffff;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
 }
 
 /* WELCOME TEXT
-   Font: Anton (Impact style), 2.7rem, white with dark shadow. */
+   Font: Anton (Impact style), mas compact na 2.0rem size, white with dark shadow. */
 .welcome-text {
   font-family: 'Anton', 'Impact', sans-serif;
-  font-size: 2.7rem;
-  letter-spacing: 4px;
+  font-size: 2.0rem;
+  letter-spacing: 3px;
   color: #ffffff;
   text-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
   line-height: 1;
 }
 
 /* WELCOME DESCRIPTION BOX
-   Function: Ang glassmorphic na kahon na may welcome message text. */
+   Function: Magandang rounded glassmorphic card na may malinis na border sa apat na sulok. */
 .welcome-description-box {
   background: rgba(255, 255, 255, 0.55);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.7);
   border-radius: 8px;
-  padding: 16px 20px;
+  padding: 18px 45px 18px 24px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
 }
 
@@ -377,24 +384,36 @@ html, body {
 }
 
 /* WELCOME PARAGRAPH TEXT
-   Function: Ang mismong welcome message text. */
+   Function: Ang mismong welcome message text — naka-set sa Open Sans (at Poppins fallback) para malinaw at madaling basahin. */
 .welcome-description-box p {
-  color: #111827;
-  font-size: 0.95rem;
-  font-weight: 600;
-  line-height: 1.55;
-  text-shadow: 0 0 1px rgba(255, 255, 255, 0.5);
+  font-family: 'Open Sans', 'Poppins', sans-serif;
+  color: #000000;
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.5;
+  margin: 0;
+  text-align: left;
+  letter-spacing: -0.15px;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
+}
+
+.welcome-description-box p span {
+  display: inline-block;
+  white-space: nowrap;
 }
 
 /* RIGHT SIDE: D-B-S-Q-M-H-S VALUES SECTION
-   Function: Ang 7 ribbon values na naka-position sa kanan ng screen. */
+   Function: Ang 7 ribbon values na mas compact at nakapwesto sa bandang KANAN (right). */
 .right-values-section {
   position: absolute;
   top: 32%;
-  right: 5%;
-  width: 40%;
-  max-width: 440px;
+  right: 4%;
+  width: auto;
+  max-width: 320px;
   z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
 }
 
 /* SVG WAVE LINE (Connecting Visual Line)
@@ -411,22 +430,25 @@ html, body {
 }
 
 /* VALUES LIST
-   Function: Vertical na listahan ng 7 value items. */
+   Function: Vertical na listahan ng 7 value items na naka-align pakanan. */
 .values-list {
   display: flex;
   flex-direction: column;
+  align-items: flex-end;
   gap: 8px;
   position: relative;
   z-index: 2;
+  width: 100%;
 }
 
 /* VALUE ITEM (Bawat Ribbon Row)
-   Function: Isang row na may circle badge + ribbon. */
+   Function: Naka-align pakanan (right side). */
 .value-item {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   position: relative;
   transition: transform 0.2s ease;
+  align-self: flex-end;
 }
 
 /* Function: Hover effect — umusod nang kaunti sa kanan */
@@ -435,17 +457,17 @@ html, body {
 }
 
 /* CIRCLE BADGE (D, B, S, Q, M, H, S Letters)
-   Function: Ang bilog na badge na may malaking letra.
-   Font: Anton, 1.5rem, naka-center ang letra. */
+   Function: Mas compact na bilog na badge (36px sa halip na 44px).
+   Font: Anton, 1.2rem, naka-center ang letra. */
 .circle-badge {
-  width: 44px;
-  height: 44px;
+  width: 36px;
+  height: 36px;
   background: #ffffff;
   border: 2px solid #0284c7;
   border-radius: 50%;      /* Perpektong bilog */
   color: #000000;
   font-family: 'Anton', 'Impact', sans-serif;
-  font-size: 1.5rem;
+  font-size: 1.2rem;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -455,40 +477,41 @@ html, body {
 }
 
 /* RIBBON BOX (Gradient Ribbon beside Badge)
-   Function: Ang blue gradient na ribbon sa tabi ng circle badge.
-   clip-path: polygon — Ginagawang pointed ang kanang dulo (arrow shape).
-   margin-left: -16px — Nag-o-overlap sa circle badge. */
+   Function: Mas maikli at eksakto lang ang haba (hindi naka-stretch nang mahaba). */
 .ribbon-box {
-  flex-grow: 1;
+  flex-grow: 0;
+  width: auto;
+  min-width: 200px;
+  max-width: 300px;
   background: linear-gradient(90deg, rgba(2, 132, 199, 0.88) 0%, rgba(56, 189, 248, 0.88) 100%);
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
   border: 1px solid rgba(255, 255, 255, 0.5);
   color: #000000;
-  padding: 6px 18px 6px 20px;
-  margin-left: -16px;
-  clip-path: polygon(0% 0%, 92% 0%, 100% 50%, 92% 100%, 0% 100%);
+  padding: 4px 28px 4px 18px;
+  margin-left: -14px;
+  clip-path: polygon(0% 0%, 88% 0%, 100% 50%, 88% 100%, 0% 100%);
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
 }
 
 /* HYPHEN (Dash separator sa ribbon) */
 .hyphen {
   font-weight: 900;
-  font-size: 1.1rem;
+  font-size: 0.95rem;
   color: #000000;
 }
 
 /* VALUE TEXT (Discipline, Brilliance, Service, etc.)
-   Font: Canva Sans / Plus Jakarta Sans */
+   Font: Open Sans (na may Poppins fallback), mas compact na 0.98rem */
 .value-text {
-  font-family: 'Canva Sans', 'Plus Jakarta Sans', sans-serif;
-  font-size: 1.15rem;
+  font-family: 'Open Sans', 'Poppins', sans-serif;
+  font-size: 0.98rem;
   font-weight: 800;
   color: #000000;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.4px;
 }
 
 
@@ -635,7 +658,7 @@ html, body {
 }
 
 .plain-core-values p {
-  font-family: 'Canva Sans', 'Plus Jakarta Sans', sans-serif;
+  font-family: 'Open Sans', 'Poppins', sans-serif;
   font-size: 0.95rem;
   font-weight: 700;
   color: #0f172a;
@@ -672,6 +695,122 @@ html, body {
   border-left: 3px solid #0284c7;
   font-style: italic;
   font-weight: 600;
+}
+
+
+/* ==============================================================================
+   SECTION 8.1: FACULTY & STAFF SECTION (About Us)
+   Function: Modern institutional card layout katulad ng university faculty/top-achiever cards:
+   - Malaking rounded image container sa itaas
+   - Malinis na puting card na may subtle border sa ilalim
+   - Naka-left-align ang pangalan at posisyon sa ibaba ng larawan
+   ============================================================================== */
+.faculty-block {
+  margin-top: 15px;
+}
+
+.faculty-dept-heading {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #0c4a6e;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  margin: 22px 0 14px 0;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e0f2fe;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.faculty-dept-heading i {
+  color: #0284c7;
+  font-size: 1rem;
+}
+
+.faculty-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 16px;
+}
+
+.faculty-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.faculty-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(2, 132, 199, 0.18);
+  border-color: #0284c7;
+}
+
+.faculty-photo-wrap {
+  width: 100%;
+  aspect-ratio: 4 / 4.8;
+  overflow: hidden;
+  background: #0f172a;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.faculty-photo-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0c4a6e 0%, #0369a1 100%);
+}
+
+.faculty-placeholder-icon {
+  font-size: 3.5rem;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.faculty-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  cursor: pointer;
+  transition: transform 0.35s ease;
+}
+
+.faculty-card:hover .faculty-photo {
+  transform: scale(1.05);
+}
+
+.faculty-info {
+  padding: 16px 18px 20px 18px;
+  width: 100%;
+  text-align: left;
+  background: #ffffff;
+}
+
+.faculty-name {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.35;
+  margin-bottom: 6px;
+  text-transform: none;
+}
+
+.faculty-role {
+  font-family: 'Open Sans', 'Poppins', sans-serif;
+  font-size: 0.82rem;
+  color: #0284c7;
+  font-weight: 600;
+  letter-spacing: 0.3px;
 }
 
 
@@ -760,10 +899,8 @@ html, body {
    ============================================================================== */
 
 /* GALLERY CONTAINER CARD
-   Function: Centered na glassmorphic card na may saktong laki para sa slider. */
+   Function: Transparent container — picture lang ang lumulutang nang walang puting card/background. */
 .gallery-container-card {
-  /* Widescreen slider box na kasing-laki ng sa video (97% lapad,
-     mula sa ilalim ng header hanggang sa ibaba ng screen). */
   position: absolute;
   top: 148px;
   left: 0;
@@ -771,12 +908,12 @@ html, body {
   margin: 0 auto;
   width: 97%;
   bottom: 12px;
-  background: rgba(255, 255, 255, 0.85);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.9);
-  border-radius: 10px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: none !important;
+  border-radius: 0;
+  box-shadow: none !important;
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -827,22 +964,13 @@ html, body {
   overflow: hidden;
 }
 
-/* BLURRED AMBIENT BACKGROUND SA BAWAT SLIDE
-   Function: Pinupuno ang kaliwa at kanang gilid gamit ang malabong kulay ng mismong poster
-   para magmukhang widescreen banner nang hindi napuputol ang totoong larawan. */
+/* BLURRED AMBIENT BACKGROUND SA BAWAT SLIDE (Tinanggal/Nakatago na) */
 .gallery-slide-bg {
-  position: absolute;
-  inset: -20px;
-  background-size: cover;
-  background-position: center;
-  filter: blur(22px) brightness(0.92);
-  transform: scale(1.08);
-  z-index: 1;
+  display: none !important;
 }
 
 /* GALLERY SLIDE IMAGE
-   Function: Ipinapakita ang BUONG poster sa gitna nang walang cropping o distortion
-   habang nakikita mula itaas hanggang ibaba. */
+   Function: Ipinapakita ang BUONG poster sa gitna nang walang blurred background. */
 .gallery-slide-img {
   position: relative;
   z-index: 2;
@@ -853,7 +981,8 @@ html, body {
   object-fit: contain;
   display: block;
   cursor: pointer;
-  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.22);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+  border-radius: 8px;
 }
 
 /* GALLERY ARROW BUTTONS (< and >)
@@ -1045,10 +1174,10 @@ html, body {
   gap: 1px;
 }
 
-/* CONTACT LABEL (Small uppercase label: "SCHOOL ADDRESS:", "EMAIL:", etc.)
-   Font: Canva Sans / Plus Jakarta Sans */
+/* CONTACT LABEL (Small uppercase label)
+   Font: Open Sans / Poppins */
 .c-label {
-  font-family: 'Canva Sans', 'Plus Jakarta Sans', sans-serif;
+  font-family: 'Open Sans', 'Poppins', sans-serif;
   font-size: 0.72rem;
   font-weight: 700;
   text-transform: uppercase;
@@ -1057,18 +1186,18 @@ html, body {
 }
 
 /* CONTACT VALUE (Bold text: Address value)
-   Font: Canva Sans / Plus Jakarta Sans */
+   Font: Open Sans / Poppins */
 .c-value {
-  font-family: 'Canva Sans', 'Plus Jakarta Sans', sans-serif;
+  font-family: 'Open Sans', 'Poppins', sans-serif;
   font-size: 0.92rem;
   font-weight: 800;
   color: #0f172a;
 }
 
 /* CONTACT LINK (Clickable: Email at Facebook links)
-   Font: Canva Sans / Plus Jakarta Sans */
+   Font: Open Sans / Poppins */
 .c-link {
-  font-family: 'Canva Sans', 'Plus Jakarta Sans', sans-serif;
+  font-family: 'Open Sans', 'Poppins', sans-serif;
   font-size: 0.92rem;
   font-weight: 800;
   color: #0284c7;
@@ -1438,6 +1567,31 @@ html, body {
     margin: 20px auto 15px auto !important;
   }
 
+  .welcome-banner {
+    margin-left: 0 !important;
+  }
+
+  .welcome-description-box {
+    padding: 16px 18px !important;
+    clip-path: none !important;
+    border-radius: 8px !important;
+    border: 1px solid rgba(255, 255, 255, 0.7) !important;
+  }
+
+  /* Sa ≤991px, natural flow din ang text */
+  .welcome-description-box p {
+    white-space: normal !important;
+  }
+
+  .welcome-description-box p span {
+    white-space: normal !important;
+    display: inline !important;
+  }
+
+  .welcome-description-box p br {
+    display: none !important;
+  }
+
   .right-values-section {
     position: relative !important;
     top: auto !important;
@@ -1445,6 +1599,13 @@ html, body {
     width: 92% !important;
     max-width: none !important;
     margin: 15px auto 30px auto !important;
+    align-items: center !important;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  .values-list {
+    align-items: center !important;
   }
 
   /* SVG wave line: Tinatago sa mobile */
@@ -1588,10 +1749,25 @@ html, body {
     align-items: center;
   }
 
-  /* School name: Mas maliit na font sa phone */
+  /* School name: 2 balanced lines at centered sa phone */
   .school-main-name {
-    font-size: 1.2rem !important;
+    font-size: 1.15rem !important;
     letter-spacing: 0.5px;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 2px !important;
+    line-height: 1.15 !important;
+  }
+
+  .school-main-name span {
+    white-space: normal !important;
+    text-align: center !important;
+    width: 100% !important;
+  }
+
+  .school-main-name .title-part-2 {
+    font-size: 0.98rem !important;
   }
 
   .school-sub-name {
@@ -1613,28 +1789,51 @@ html, body {
     padding: 14px 16px !important;
   }
 
+  /* Sa mobile: tanggalin ang forced line breaks, natural flow na lang ang text */
   .welcome-description-box p {
-    font-size: 0.9rem !important;
+    font-size: 0.92rem !important;
+    font-weight: 700 !important;
+    text-align: justify !important;
+    text-justify: inter-word !important;
+    line-height: 1.55 !important;
+    letter-spacing: 0 !important;
+    white-space: normal !important;
+    word-spacing: normal !important;
   }
 
-  /* Core values ribbons: Mas maliit */
-  .value-item {
-    gap: 0;
+  /* Alisin ang nowrap sa spans para sa mobile */
+  .welcome-description-box p span {
+    white-space: normal !important;
+    display: inline !important;
   }
 
+  /* Itago ang forced line breaks (<br>) sa mobile */
+  .welcome-description-box p br {
+    display: none !important;
+  }
+
+  /* Core values ribbons: Mas maliit sa phone, naka-center */
   .circle-badge {
-    width: 36px !important;
-    height: 36px !important;
-    font-size: 1.15rem !important;
+    width: 30px !important;
+    height: 30px !important;
+    font-size: 1rem !important;
   }
 
+  .value-item {
+    align-self: center !important;
+  }
+
+  /* Ribbon boxes: Mas mahaba para mas makita ang mga salita */
   .ribbon-box {
-    padding: 5px 12px 5px 16px !important;
-    margin-left: -12px !important;
+    padding: 3px 28px 3px 14px !important;
+    margin-left: -10px !important;
+    min-width: 200px !important;
+    max-width: 280px !important;
+    clip-path: polygon(0% 0%, 88% 0%, 100% 50%, 88% 100%, 0% 100%) !important;
   }
 
   .value-text {
-    font-size: 0.95rem !important;
+    font-size: 0.85rem !important;
   }
 
   /* Announcements: 1-column sa phone (mas mabasa ang mga larawan) */

@@ -54,47 +54,33 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
   // ============================================================================
-  // SECTION 3: SINGLE-PAGE VIEW SWITCHER (SPA NAVIGATION)
-  // Function: Lumilipat ng tab/view (Home, About Us, Announcements, Contacts)
-  // nang hindi nagre-reload ang browser page.
+  // SECTION 3: MULTI-PAGE & IN-PAGE NAVIGATION SUPPORT
+  // Function: Isinasara ang mobile menu kapag may piniling tab.
+  // Kung multi-page link (tulad ng about.html), hinahayaang lumipat ang browser
+  // sa bagong HTML page. Kung may in-page data-target sa parehong page, nag-sswitch
+  // lamang ng view nang walang reload.
   // ============================================================================
   navLinks.forEach(link => {
     link.addEventListener('click', (e) => {
-      e.preventDefault(); // Pigilan ang standard jump anchor link behavior (#)
-
-      // FUNCTION: Kusa isara ang mobile menu kapag may napiling tab ang user
+      // FUNCTION: Kusa isara ang mobile menu kapag may piniling tab ang user
       if (mobileMenuBtn && navLinksContainer) {
         mobileMenuBtn.classList.remove('active');
         navLinksContainer.classList.remove('open');
       }
 
-      // FUNCTION: I-highlight ang kasalukuyang piniling nav link (Active State)
-      navLinks.forEach(l => l.classList.remove('active'));
-      link.classList.add('active');
-
-      // FUNCTION: Kunin ang target view ID mula sa 'data-target' attribute (hal. 'about-view')
       const targetViewId = link.getAttribute('data-target');
+      const targetView = targetViewId ? document.getElementById(targetViewId) : null;
 
-      if (targetViewId) {
-        const targetView = document.getElementById(targetViewId);
-        
-        // FUNCTION: Itago ang lahat ng kasalukuyang views at ilabas lamang ang napiling view
-        if (targetView) {
-          pageViews.forEach(v => v.classList.remove('active'));
-          targetView.classList.add('active'); // Nilalagyan ng class na 'active' para maging visible (opacity: 1)
-          
-          // FUNCTION: I-scroll ang screen pabalik sa itaas para malinis ang pagbasa
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        } else {
-          // FUNCTION Fallback: Kung wala pa ang view, bumalik sa Home
-          if (targetViewId === 'home-view' || targetViewId === 'about-view' || targetViewId === 'announcements-view' || targetViewId === 'contact-view') {
-            pageViews.forEach(v => v.classList.remove('active'));
-            const homeView = document.getElementById('home-view');
-            if (homeView) homeView.classList.add('active');
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-          }
-        }
+      // Kung may matching view sa parehong page (single-page fallback), i-switch ang view
+      if (targetView) {
+        e.preventDefault();
+        navLinks.forEach(l => l.classList.remove('active'));
+        link.classList.add('active');
+        pageViews.forEach(v => v.classList.remove('active'));
+        targetView.classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
       }
+      // Kung ibang .html file ang href (hal. about.html, contact.html), hahayaan ang normal page navigation
     });
   });
 

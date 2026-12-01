@@ -699,7 +699,7 @@ html, body {
 
 
 /* ==============================================================================
-   SECTION 8.1: FACULTY & STAFF SECTION (About Us)
+   SECTION 8.1: LIST OF TEACHERS SECTION (About Us)
    Function: Modern institutional card layout katulad ng university faculty/top-achiever cards:
    - Malaking rounded image container sa itaas
    - Malinis na puting card na may subtle border sa ilalim
@@ -727,6 +727,26 @@ html, body {
 .faculty-dept-heading i {
   color: #0284c7;
   font-size: 1rem;
+}
+
+.faculty-dept-heading-center {
+  justify-content: center;
+  text-align: center;
+}
+
+.faculty-head-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.faculty-head-card {
+  width: 100%;
+  max-width: 260px;
+}
+
+.faculty-head-card .faculty-info {
+  text-align: center;
 }
 
 .faculty-grid {

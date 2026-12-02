@@ -50,7 +50,7 @@
        kulay, laki ng text, layout, responsive design, animations
        ?v= parameter: Cache buster para ma-refresh agad sa browser
        ============================================== -->
-  <link rel="stylesheet" href="styles.css?v=20261201_v1">
+  <link rel="stylesheet" href="styles.css?v=20261202_v1">
 </head>
 <body>
 
@@ -145,25 +145,76 @@
         <div class="about-container-card">
           <div class="about-scroll-body">
 
+            <!-- ACADEMIC PROGRAMS INTRO -->
             <div class="about-block">
               <h3 class="about-section-heading">ACADEMIC PROGRAMS</h3>
-              <p class="about-text">
+              <p class="about-text" style="font-size: 0.95rem; color: #1e293b; line-height: 1.6;">
                 Doña Basilia S. Quilon Memorial High School (DBSQMHS) offers Secondary Education programs under the Department of Education (DepEd), covering both Junior High School and Senior High School levels.
               </p>
             </div>
 
             <div class="about-block">
-              <h3 class="about-section-heading">JUNIOR HIGH SCHOOL (JHS)</h3>
-              <p class="about-text">
-                Grades 7 to 10 — Providing foundational secondary education focused on core academic competencies, character formation, and holistic learner development.
-              </p>
+              <h3 class="about-section-heading">Grade Levels (7–12)</h3>
+            </div>
+
+            <!-- JUNIOR HIGH SCHOOL (JHS) SECTION - Side-by-side layout -->
+            <div class="about-block">
+              <div style="display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap;">
+                <img src="assets/academics_jhs_class_1.jpg?v=20261202_v2" alt="Junior High School" class="poster-card-img poster-trigger" data-img="assets/academics_jhs_class_1.jpg?v=20261202_v2" style="width: 340px; height: 230px; object-fit: cover; border-radius: 8px; flex-shrink: 0; cursor: pointer;">
+                <div style="flex: 1; min-width: 240px;">
+                  <h4 style="font-size: 1.15rem; font-weight: 600; color: #0284c7; margin-bottom: 6px;">Junior High School</h4>
+                  <ul style="list-style-type: disc; padding-left: 20px; color: #334155; display: flex; flex-direction: column; gap: 3px; font-size: 0.92rem; margin-bottom: 8px;">
+                    <li><strong>Grade 7</strong> – First Year</li>
+                    <li><strong>Grade 8</strong> – Second Year</li>
+                    <li><strong>Grade 9</strong> – Third Year</li>
+                    <li><strong>Grade 10</strong> – Fourth Year</li>
+                  </ul>
+                  <p style="font-size: 0.85rem; color: #64748b; font-style: italic;">Builds students' basic knowledge, skills, and confidence.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- SENIOR HIGH SCHOOL (SHS) SECTION - Side-by-side layout -->
+            <div class="about-block">
+              <div style="display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap;">
+                <img src="assets/tvl_class.png" alt="Senior High School" class="poster-card-img poster-trigger" data-img="assets/tvl_class.png" style="width: 340px; height: 230px; object-fit: cover; border-radius: 8px; flex-shrink: 0; cursor: pointer;">
+                <div style="flex: 1; min-width: 240px;">
+                  <h4 style="font-size: 1.15rem; font-weight: 600; color: #0284c7; margin-bottom: 6px;">Senior High School</h4>
+                  <ul style="list-style-type: disc; padding-left: 20px; color: #334155; display: flex; flex-direction: column; gap: 3px; font-size: 0.92rem; margin-bottom: 8px;">
+                    <li><strong>Grade 11</strong> – First Year</li>
+                    <li><strong>Grade 12</strong> – Second Year</li>
+                  </ul>
+                  <p style="font-size: 0.85rem; color: #64748b; font-style: italic;">Prepares students for college, employment, and future opportunities.</p>
+                </div>
+              </div>
             </div>
 
             <div class="about-block">
-              <h3 class="about-section-heading">SENIOR HIGH SCHOOL (SHS)</h3>
-              <p class="about-text">
-                Grades 11 to 12 — Preparing learners for higher education, employment, and entrepreneurship. Additional curriculum and track details will be posted soon.
-              </p>
+              <h3 class="about-section-heading">Curriculum</h3>
+            </div>
+
+            <!-- Junior High School Curriculum Block -->
+            <div class="about-block">
+              <h4 style="font-size: 1.1rem; font-weight: 600; color: #0284c7; margin-bottom: 10px;">Junior High School Curriculum</h4>
+              <ul style="list-style-type: disc; padding-left: 20px; color: #334155; display: flex; flex-direction: column; gap: 6px; line-height: 1.5; font-size: 0.92rem;">
+                <li>English</li>
+                <li>Filipino</li>
+                <li>Mathematics</li>
+                <li>Science</li>
+                <li>Araling Panlipunan</li>
+                <li>Technology and Livelihood Education (TLE)</li>
+                <li>Music, Arts, Physical Education, and Health (MAPEH)</li>
+                <li>Values Education</li>
+              </ul>
+            </div>
+
+            <!-- Senior High School Curriculum Block -->
+            <div class="about-block">
+              <h4 style="font-size: 1.1rem; font-weight: 600; color: #0284c7; margin-bottom: 10px;">Senior High School Curriculum</h4>
+              <ul style="list-style-type: disc; padding-left: 20px; color: #334155; display: flex; flex-direction: column; gap: 6px; line-height: 1.5; font-size: 0.92rem;">
+                <li><strong>TVL</strong> (Technical-Vocational-Livelihood)</li>
+                <li><strong>GAS</strong> (General Academic Strand) under Academic Track</li>
+              </ul>
             </div>
 
           </div>
@@ -172,17 +223,6 @@
     </main>
   </div>
 
-  <!-- ==============================================================
-       POSTER LIGHTBOX MODAL (Fullscreen Popup)
-       Function: Kapag ni-click ang isang announcement poster,
-       nagbubukas ang isang fullscreen dark overlay na may
-       pinalaking kopya ng poster para mas mabasa.
-       
-       Puwedeng isara sa 3 paraan:
-       1. Pindutin ang X button (Close)
-       2. I-click ang madilim na background sa labas
-       3. Pindutin ang Escape key sa keyboard
-       ============================================================== -->
   <div class="poster-modal-overlay" id="posterModal">
     <div class="poster-modal-box">
       <!-- CLOSE BUTTON (X)

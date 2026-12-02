@@ -870,18 +870,24 @@ html, body {
 /* POSTERS GRID LAYOUT
    Function: 2-column grid para magkatabi ang mga poster.
    Sa mobile, magiging 1-column (via media query). */
-.announcements-posters-grid {
+.announcements-posters-grid,
+.academics-photos-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 22px;
   align-items: stretch;
 }
 
+.academics-photos-grid {
+  margin-top: 16px;
+}
+
 /* POSTER CARD (Individual Poster Container)
-   Function: Ang frame ng bawat poster image.
+   Function: Ang frame ng bawat poster/academics image.
    aspect-ratio: 960/678 — Ang eksaktong ratio ng Canva poster images.
    cursor: pointer — Nagbabago ang cursor para malinaw na clickable ito. */
-.poster-card {
+.poster-card,
+.academics-photo-card {
   aspect-ratio: 960 / 678;
   width: 100%;
   border-radius: 10px;
@@ -893,9 +899,14 @@ html, body {
   cursor: pointer;
 }
 
+.academics-photo-card {
+  aspect-ratio: 4 / 3;
+}
+
 /* POSTER CARD HOVER EFFECT
    Function: Umangat ng 4px at mas matinding shadow kapag hovered. */
-.poster-card:hover {
+.poster-card:hover,
+.academics-photo-card:hover {
   transform: translateY(-4px);
   box-shadow: 0 14px 32px rgba(2, 132, 199, 0.35);
 }
@@ -1729,8 +1740,9 @@ html, body {
     font-size: 1.25rem;
   }
 
-  /* Posters: 2-column sa tablets */
-  .announcements-posters-grid {
+  /* Posters & Academics Photos: 2-column sa tablets */
+  .announcements-posters-grid,
+  .academics-photos-grid {
     grid-template-columns: repeat(2, 1fr) !important;
     gap: 16px;
   }
@@ -1856,8 +1868,9 @@ html, body {
     font-size: 0.85rem !important;
   }
 
-  /* Announcements: 1-column sa phone (mas mabasa ang mga larawan) */
-  .announcements-posters-grid {
+  /* Announcements & Academics Photos: 1-column sa phone */
+  .announcements-posters-grid,
+  .academics-photos-grid {
     grid-template-columns: 1fr !important;
     gap: 16px !important;
   }

@@ -24,16 +24,14 @@
 
   <!-- ==============================================
        EXTERNAL FONTS (Google Fonts CDN)
-       Function: Kinukuha ang mga opisyal na font mula sa Google Fonts:
+       Function: Kinukuha ang 3 opisyal na font mula sa Google Fonts:
        1. Inter — para sa top navigation menu links (clean, modern, sleek)
-       2. Anton — para sa WELCOME ribbon at badges
-       3. Noto Serif (Extra Condensed) — para sa school name header
-       4. Poppins — para sa pangkalahatang body text at about section (friendly at modern)
-       5. Open Sans — para sa welcome box message, values text, at contact labels (malinaw at readable)
+       2. Poppins — para sa school name header, WELCOME banner, badges, headings, at body text
+       3. Open Sans — para sa welcome box message, values text, roles, at contact labels
        ============================================== -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Noto+Serif:ital,wdth,wght@0,62.5..100,400..900;1,62.5..100,400..900&family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
   <!-- ==============================================
        FONT AWESOME ICONS (CDN)
@@ -50,7 +48,7 @@
        kulay, laki ng text, layout, responsive design, animations
        ?v= parameter: Cache buster para ma-refresh agad sa browser
        ============================================== -->
-  <link rel="stylesheet" href="styles.css?v=20261202_v1">
+  <link rel="stylesheet" href="styles.css?v=20261203_v6">
 </head>
 <body>
 
@@ -145,58 +143,61 @@
         <div class="about-container-card">
           <div class="about-scroll-body">
 
-            <!-- ACADEMIC PROGRAMS INTRO -->
+            <!-- ACADEMIC PROGRAMS -->
             <div class="about-block">
               <h3 class="about-section-heading">ACADEMIC PROGRAMS</h3>
-              <p class="about-text" style="font-size: 0.95rem; color: #1e293b; line-height: 1.6;">
+              <p class="about-text">
                 Doña Basilia S. Quilon Memorial High School (DBSQMHS) offers Secondary Education programs under the Department of Education (DepEd), covering both Junior High School and Senior High School levels.
               </p>
             </div>
 
+            <!-- GRADE LEVELS (7–12) -->
             <div class="about-block">
-              <h3 class="about-section-heading">Grade Levels (7–12)</h3>
-            </div>
+              <h3 class="about-section-heading">GRADE LEVELS (7–12)</h3>
+              <div class="academics-levels-stack">
 
-            <!-- JUNIOR HIGH SCHOOL (JHS) SECTION - Side-by-side layout -->
-            <div class="about-block">
-              <div style="display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap;">
-                <img src="assets/academics_jhs_class_1.jpg?v=20261202_v2" alt="Junior High School" class="poster-card-img poster-trigger" data-img="assets/academics_jhs_class_1.jpg?v=20261202_v2" style="width: 340px; height: 230px; object-fit: cover; border-radius: 8px; flex-shrink: 0; cursor: pointer;">
-                <div style="flex: 1; min-width: 240px;">
-                  <h4 style="font-size: 1.15rem; font-weight: 600; color: #0284c7; margin-bottom: 6px;">Junior High School</h4>
-                  <ul style="list-style-type: disc; padding-left: 20px; color: #334155; display: flex; flex-direction: column; gap: 3px; font-size: 0.92rem; margin-bottom: 8px;">
-                    <li><strong>Grade 7</strong> – First Year</li>
-                    <li><strong>Grade 8</strong> – Second Year</li>
-                    <li><strong>Grade 9</strong> – Third Year</li>
-                    <li><strong>Grade 10</strong> – Fourth Year</li>
-                  </ul>
-                  <p style="font-size: 0.85rem; color: #64748b; font-style: italic;">Builds students' basic knowledge, skills, and confidence.</p>
+                <!-- Junior High School -->
+                <div class="academics-level-card">
+                  <div class="academics-level-thumb">
+                    <img src="assets/academics_jhs_class_1.jpg?v=20261202_v2" alt="Junior High School" class="poster-card-img poster-trigger" data-img="assets/academics_jhs_class_1.jpg?v=20261202_v2">
+                  </div>
+                  <div class="academics-level-info">
+                    <h4 class="academics-level-title">Junior High School</h4>
+                    <ul class="academics-bullet-list">
+                      <li><strong>Grade 7</strong> – First Year</li>
+                      <li><strong>Grade 8</strong> – Second Year</li>
+                      <li><strong>Grade 9</strong> – Third Year</li>
+                      <li><strong>Grade 10</strong> – Fourth Year</li>
+                    </ul>
+                    <p class="academics-level-note">Builds students' basic knowledge, skills, and confidence.</p>
+                  </div>
                 </div>
+
+                <!-- Senior High School -->
+                <div class="academics-level-card">
+                  <div class="academics-level-thumb">
+                    <img src="assets/academics_tvl_class_1.jpg?v=20261203_v5" alt="Senior High School" class="poster-card-img poster-trigger" data-img="assets/academics_tvl_class_1.jpg?v=20261203_v5">
+                  </div>
+                  <div class="academics-level-info">
+                    <h4 class="academics-level-title">Senior High School</h4>
+                    <ul class="academics-bullet-list">
+                      <li><strong>Grade 11</strong> – First Year</li>
+                      <li><strong>Grade 12</strong> – Second Year</li>
+                    </ul>
+                    <p class="academics-level-note">Prepares students for college, employment, and future opportunities.</p>
+                  </div>
+                </div>
+
               </div>
             </div>
 
-            <!-- SENIOR HIGH SCHOOL (SHS) SECTION - Side-by-side layout -->
+            <!-- CURRICULUM -->
             <div class="about-block">
-              <div style="display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap;">
-                <img src="assets/tvl_class.png" alt="Senior High School" class="poster-card-img poster-trigger" data-img="assets/tvl_class.png" style="width: 340px; height: 230px; object-fit: cover; border-radius: 8px; flex-shrink: 0; cursor: pointer;">
-                <div style="flex: 1; min-width: 240px;">
-                  <h4 style="font-size: 1.15rem; font-weight: 600; color: #0284c7; margin-bottom: 6px;">Senior High School</h4>
-                  <ul style="list-style-type: disc; padding-left: 20px; color: #334155; display: flex; flex-direction: column; gap: 3px; font-size: 0.92rem; margin-bottom: 8px;">
-                    <li><strong>Grade 11</strong> – First Year</li>
-                    <li><strong>Grade 12</strong> – Second Year</li>
-                  </ul>
-                  <p style="font-size: 0.85rem; color: #64748b; font-style: italic;">Prepares students for college, employment, and future opportunities.</p>
-                </div>
-              </div>
-            </div>
+              <h3 class="about-section-heading">CURRICULUM</h3>
 
-            <div class="about-block">
-              <h3 class="about-section-heading">Curriculum</h3>
-            </div>
-
-            <!-- Junior High School Curriculum Block -->
-            <div class="about-block">
-              <h4 style="font-size: 1.1rem; font-weight: 600; color: #0284c7; margin-bottom: 10px;">Junior High School Curriculum</h4>
-              <ul style="list-style-type: disc; padding-left: 20px; color: #334155; display: flex; flex-direction: column; gap: 6px; line-height: 1.5; font-size: 0.92rem;">
+              <!-- Junior High School Curriculum -->
+              <h4 class="faculty-dept-heading"><i class="fa-solid fa-graduation-cap"></i> Junior High School Curriculum</h4>
+              <ul class="academics-bullet-list">
                 <li>English</li>
                 <li>Filipino</li>
                 <li>Mathematics</li>
@@ -206,14 +207,12 @@
                 <li>Music, Arts, Physical Education, and Health (MAPEH)</li>
                 <li>Values Education</li>
               </ul>
-            </div>
 
-            <!-- Senior High School Curriculum Block -->
-            <div class="about-block">
-              <h4 style="font-size: 1.1rem; font-weight: 600; color: #0284c7; margin-bottom: 10px;">Senior High School Curriculum</h4>
-              <ul style="list-style-type: disc; padding-left: 20px; color: #334155; display: flex; flex-direction: column; gap: 6px; line-height: 1.5; font-size: 0.92rem;">
-                <li><strong>TVL</strong> (Technical-Vocational-Livelihood)</li>
-                <li><strong>GAS</strong> (General Academic Strand) under Academic Track</li>
+              <!-- Senior High School Curriculum -->
+              <h4 class="faculty-dept-heading" style="margin-top: 28px;"><i class="fa-solid fa-user-graduate"></i> Senior High School Curriculum</h4>
+              <ul class="academics-bullet-list">
+                <li>Technical-Vocational-Livelihood (TVL)</li>
+                <li>General Academic Strand (GAS)</li>
               </ul>
             </div>
 
@@ -223,6 +222,17 @@
     </main>
   </div>
 
+  <!-- ==============================================================
+       POSTER LIGHTBOX MODAL (Fullscreen Popup)
+       Function: Kapag ni-click ang isang announcement poster,
+       nagbubukas ang isang fullscreen dark overlay na may
+       pinalaking kopya ng poster para mas mabasa.
+       
+       Puwedeng isara sa 3 paraan:
+       1. Pindutin ang X button (Close)
+       2. I-click ang madilim na background sa labas
+       3. Pindutin ang Escape key sa keyboard
+       ============================================================== -->
   <div class="poster-modal-overlay" id="posterModal">
     <div class="poster-modal-box">
       <!-- CLOSE BUTTON (X)

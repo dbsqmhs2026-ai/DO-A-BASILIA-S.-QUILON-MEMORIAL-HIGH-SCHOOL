@@ -1,89 +1,29 @@
-<!-- ======================================================================
-     DOÑA BASILIA S. QUILON MEMORIAL HIGH SCHOOL (DBSQMHS) - WEBSITE
-     Function / Purpose:
-       Bahagi ng multi-page school website ng DBSQMHS.
-       Magkakahiwalay na HTML pages ang bawat tab sa navigation:
-       - index.html         (Home)
-       - about.html         (About Us + List of Teachers: School Head, JHS & SHS Teachers, Administrative Officer)
-       - academics.html     (Academics)
-       - announcements.html (Announcements)
-       - gallery.html       (Gallery)
-       - contact.html       (Contact Us)
-     ====================================================================== -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Character encoding: UTF-8 para sa Filipino characters tulad ng Ñ -->
   <meta charset="UTF-8">
 
-  <!-- Responsive viewport: Nag-aadjust ng layout depende sa laki ng screen (phone, tablet, laptop) -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Title ng page na lumalabas sa browser tab -->
   <title>About Us | Doña Basilia S. Quilon Memorial High School</title>
 
-  <!-- ==============================================
-       EXTERNAL FONTS (Google Fonts CDN)
-       Function: Kinukuha ang 3 opisyal na font mula sa Google Fonts:
-       1. Inter — para sa top navigation menu links (clean, modern, sleek)
-       2. Poppins — para sa school name header, WELCOME banner, badges, headings, at body text
-       3. Open Sans — para sa welcome box message, values text, roles, at contact labels
-       ============================================== -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-  <!-- ==============================================
-       FONT AWESOME ICONS (CDN)
-       Function: Nagbibigay ng mga icon tulad ng:
-       - fa-location-dot (📍 para sa address)
-       - fa-envelope (✉️ para sa email)
-       - fa-facebook-f (📘 para sa Facebook page)
-       ============================================== -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-  <!-- ==============================================
-       CUSTOM STYLESHEET (Local CSS File)
-       Function: Lahat ng styling/design ng website —
-       kulay, laki ng text, layout, responsive design, animations
-       ?v= parameter: Cache buster para ma-refresh agad sa browser
-       ============================================== -->
-  <link rel="stylesheet" href="styles.css?v=20261203_3fonts">
+  <link rel="stylesheet" href="styles.css?v=20261205_v10">
 </head>
 <body>
 
-  <!-- ==============================================================
-       PAGE WRAPPER (Fullscreen Container)
-       Function: Bumabalot sa buong website.
-       Ginagawang fullscreen (100vw x 100vh) ang layout para
-       maging tulad ng isang presentation slide ang bawat view.
-       ============================================================== -->
   <div class="page-wrapper">
 
-    <!-- ============================================================
-         TOP NAVIGATION BAR
-         Function: Ang menu bar sa pinaka-itaas ng website.
-         May 6 na link: HOME, ABOUT US, ACADEMICS, ANNOUNCEMENTS,
-         GALLERY, at CONTACT US.
-         Sa mobile/tablet, nagiging hamburger menu (3 guhit).
-         ============================================================ -->
     <nav class="top-nav">
 
-      <!-- HAMBURGER MENU BUTTON (Mobile Only)
-           Function: Lumilitaw lamang sa maliliit na screen (phone/tablet).
-           Kapag pinindot, nagbubukas ng dropdown drawer menu.
-           Ang 3 <span class="bar"> ay ang 3 horizontal lines ng hamburger icon. -->
       <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Navigation Menu">
-        <span class="bar"></span> <!-- Itaas na guhit -->
-        <span class="bar"></span> <!-- Gitna na guhit -->
-        <span class="bar"></span> <!-- Ibaba na guhit -->
-      </button>
+        <span class="bar"></span>        <span class="bar"></span>        <span class="bar"></span>      </button>
 
-      <!-- NAVIGATION LINKS LIST
-           Function: Ang listahan ng 6 na clickable tabs.
-           Ang 'data-target' attribute ay nagsasabi sa JavaScript
-           kung aling page-view ang ipapakita.
-           Ang 'active' class ay nagma-mark kung aling tab ang kasalukuyang napili. -->
       <ul class="nav-links" id="navLinks">
         <li><a href="index.html" class="nav-link">HOME</a></li>
         <li><a href="about.html" class="nav-link active">ABOUT US</a></li>
@@ -94,38 +34,15 @@
       </ul>
     </nav>
 
-    <!-- ============================================================
-         MAIN CONTENT AREA (Hero Screen)
-         Function: Ang pangunahing lugar kung saan lumalabas ang
-         background photo ng school gate at ang lahat ng mga views.
-         ============================================================ -->
     <main class="hero-screen">
 
-      <!-- BACKGROUND IMAGE (School Gate Photo)
-           Function: Full-screen na background image ng harapan ng paaralan.
-           Naka-object-fit: cover para pumuno ng buong screen nang walang distortion. -->
       <img src="assets/school_gate_full.jpg?v=20261127_bg_blurred" alt="Doña Basilia S. Quilon Memorial High School Gate" class="bg-gate">
 
-      <!-- ==========================================================
-           HEADER SECTION (Logo + School Name)
-           Function: Ang glassmorphic (frosted glass effect) na header
-           na naglalaman ng:
-           1. School logo (overlapping sa kaliwa)
-           2. School name: "DOÑA BASILIA S. QUILON" at "MEMORIAL HIGH SCHOOL"
-           Palaging visible ito sa lahat ng views/tabs.
-           ========================================================== -->
       <div class="header-container-wrapper">
-        <!-- School Logo (Overlapping Style)
-             Function: Naka-overlap sa kaliwa ng glass header box.
-             margin-right: -48px sa CSS ang nagpapalabas sa overlap effect. -->
         <img src="assets/logo.png" alt="DBSQMHS Logo" class="school-logo-overlap">
 
-        <!-- Glass Header Box (Translucent Card)
-             Function: Ang semi-transparent na kahon sa likod ng school name.
-             Gumagamit ng backdrop-filter: blur() para sa frosted glass effect. -->
         <div class="glass-header-box">
           <div class="school-title-area">
-            <!-- School Name: 1 line sa desktop, 2 balanced lines sa mobile via span -->
             <h1 class="school-main-name">
               <span class="title-part-1">DOÑA BASILIA S. QUILON</span>
               <span class="title-part-2">MEMORIAL HIGH SCHOOL</span>
@@ -134,26 +51,11 @@
         </div>
       </div>
 
-      <!-- ==========================================================
-           VIEW 2: ABOUT US
-           Function: Nagpapakita ng impormasyon tungkol sa paaralan.
-           Naglalaman ng:
-           1. School Profile — Maikling paglalarawan ng DBSQMHS
-           2. Mission — Ang misyon ng DepEd at paaralan
-           3. Vision — Ang pangarap ng DepEd para sa mga Pilipino
-           4. Core Values — Maka-Diyos, Makatao, Makakalikasan, Makabansa
-           5. History — Kasaysayan ng pagkakatatag ng paaralan
-           ========================================================== -->
       <div class="page-view active" id="about-view">
 
-        <!-- ABOUT US CONTAINER CARD
-             Function: Glassmorphic na container card na may scrollable content.
-             Naka-position: absolute sa desktop, nag-aadjust sa mobile. -->
         <div class="about-container-card">
           <div class="about-scroll-body">
             
-            <!-- SCHOOL PROFILE BLOCK
-                 Function: Maikling paglalarawan kung ano ang DBSQMHS -->
             <div class="about-block profile-block">
               <h3 class="about-section-heading">School Profile</h3>
               <p class="profile-lead">
@@ -161,13 +63,8 @@
               </p>
             </div>
 
-            <!-- MISSION & VISION 2-COLUMN GRID
-                 Function: Naka-display side-by-side ang Mission at Vision
-                 sa desktop. Sa mobile, nag-iistack vertically. -->
             <div class="mv-grid">
 
-              <!-- MISSION BLOCK
-                   Function: Ang opisyal na misyon ng DepEd -->
               <div class="about-block mv-block">
                 <h3 class="about-section-heading">Mission</h3>
                 <p>To protect and promote the right of every Filipino to quality, equitable, culture-based, and complete basic education where:</p>
@@ -179,16 +76,11 @@
                 </div>
               </div>
 
-              <!-- VISION & CORE VALUES BLOCK
-                   Function: Ang opisyal na pangarap ng DepEd at ang 4 na Core Values -->
               <div class="about-block mv-block">
                 <h3 class="about-section-heading">Vision</h3>
                 <p>We dream of Filipinos who passionately love their country and whose values and competencies enable them to realize their full potential and contribute meaningfully to building the nation.</p>
                 <p style="margin-top: 10px;">As a learner-centered public institution, the Department of Education continuously improves itself to better serve its stakeholders.</p>
 
-                <!-- DEPED CORE VALUES SUB-BLOCK
-                     Function: Listahan ng 4 na DepEd Core Values
-                     (plain text, walang icons ayon sa request ng user) -->
                 <div class="core-values-sub-block">
                   <h4 class="core-values-heading">Core Values</h4>
                   <div class="plain-core-values">
@@ -201,10 +93,6 @@
               </div>
             </div>
 
-            <!-- HISTORY BLOCK
-                 Function: Ang buong kasaysayan ng pagkakatatag ng DBSQMHS
-                 mula sa ideya ni Mr. Edmundo B. Aladano noong 2004.
-                 May border-left: 4px solid blue para sa visual accent. -->
             <div class="about-block history-block">
               <h3 class="about-section-heading">HISTORY</h3>
               <div class="history-content-text">
@@ -223,68 +111,18 @@
                 <p>
                   Mr. Aladano begun to visit and invite every family in Bagong Sirang including the nearby barangays whom he knew had incoming first year high school students, hence, enrolment for the school year 2004-2005 was successfully done. Thus, the birth of <strong>Doña Basilia S. Quilon Memorial High School</strong>.
                 </p>
-                <!-- Closing/Conclusion Paragraph
-                     Function: Naka-highlight na summary ng kasaysayan
-                     na may italic styling at blue left border -->
                 <p class="history-conclusion">
                   It was through the significant efforts of these benevolent leaders that Doña Basilia S. Quilon Memorial High School has made it possible to be where it is now. Each year brings out a new phase of improvement with the thought of adhering to the vision and mission of the DepEd and always with the hope of molding the youth for the nation's progress.
                 </p>
               </div>
             </div>
 
-            <!-- LIST OF TEACHERS BLOCK
-                 Function: Pagpapakilala sa School Head, mga guro (JHS & SHS),
-                 at Administrative Officer ng DBSQMHS na may larawan at pangalan.
-
-                 SCHOOL HEAD (1):
-                   1. LUZON, REYNAN F. — Head Teacher III / School Head
-
-                 JUNIOR HIGH SCHOOL (JHS) TEACHERS (20):
-                   1. ALARCON, RYAN D. — Teacher III
-                   2. ALBINO, EMIDA A. — Teacher I
-                   3. AZAÑES, CHANTAL C. — Teacher VI
-                   4. BABELONIA, RUFA MAE D. — Teacher VI
-                   5. BORJA, MARLON O. — Teacher VI
-                   6. DASMARIÑAS, THEA T. — Teacher III
-                   7. DINEROS, MILLANDRES JR. P. — Teacher I
-                   8. ESPINA, SHARMIENE MAE P. — Teacher VI
-                   9. ESPIÑA, JESSA C. — Teacher I
-                  10. HERRERO, HAZEL ANNE P. — Teacher IV
-                  11. JIMENEZ, APRILLE ROSE I. — Teacher IV
-                  12. MARMOL, ELEANOR A. — Teacher VI
-                  13. MOJADO, CINDY L. — Teacher VI
-                  14. MOJAR, EDITH ABEGAIL B. — Teacher VI
-                  15. NACARIO, KAREN D. — Teacher VI
-                  16. OLIVARES, JAN CARLO L. — Teacher I
-                  17. SAN ANDRES, BEVERLY G. — Teacher VI
-                  18. SOLOSA, JUNAVEL L. — Teacher I
-                  19. VELARDE, CYRELL R. — Teacher VI
-                  20. VIÑAS, RAQUEL B. — Teacher VI
-
-                 SENIOR HIGH SCHOOL (SHS) TEACHERS (11):
-                   1. CABALQUINTO, CLARISSA M. — Teacher II
-                   2. CANCHELA, MARY JEAN A. — Teacher I
-                   3. CARANDANG, RAPHA-EL B. — Teacher II
-                   4. CONTANTE, RAZEL B. — Teacher I
-                   5. DELA TORRE, JELYN B. — Teacher V
-                   6. ELQUIERO, MICKO A. — Teacher I
-                   7. MARASIGAN, ELVIE JOY D. — Teacher I
-                   8. MORADA, REYMAR R. — Teacher I
-                   9. RAMIREZ, NERISSA B. — Teacher I
-                  10. RETRETA, JHONA B. — Teacher II
-                  11. VILLANO, FURIMAE V. — Teacher IV
-
-                 ADMINISTRATIVE OFFICER (2):
-                   1. HERNANDEZ, EMMANUEL V. — Administrative Officer II
-                   2. STA. CLARA, ANA FATIMA A. — School Counselor Associate I -->
             <div class="about-block faculty-block">
               <h3 class="about-section-heading">LIST OF TEACHERS</h3>
 
-              <!-- SCHOOL HEAD (Naka-center sa pinakataas) -->
               <h4 class="faculty-dept-heading faculty-dept-heading-center"><i class="fa-solid fa-user-tie"></i> School Head</h4>
               <div class="faculty-head-wrap">
 
-                <!-- LUZON, REYNAN F. -->
                 <div class="faculty-card faculty-head-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_reynan_luzon.jpg?v=20261201_v1" alt="LUZON, REYNAN F." class="faculty-photo poster-trigger" data-img="assets/faculty_reynan_luzon.jpg?v=20261201_v1">
@@ -297,11 +135,9 @@
 
               </div>
 
-              <!-- JUNIOR HIGH SCHOOL (JHS) -->
               <h4 class="faculty-dept-heading" style="margin-top: 36px;"><i class="fa-solid fa-graduation-cap"></i> Junior High School (JHS)</h4>
               <div class="faculty-grid">
 
-                <!-- 1. ALARCON, RYAN D. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_ryan_alarcon.jpg?v=20261130_v2" alt="ALARCON, RYAN D." class="faculty-photo poster-trigger" data-img="assets/faculty_ryan_alarcon.jpg?v=20261130_v2">
@@ -312,7 +148,6 @@
                   </div>
                 </div>
 
-                <!-- 2. ALBINO, EMIDA A. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_emida_albino.jpg?v=20261130_v2" alt="ALBINO, EMIDA A." class="faculty-photo poster-trigger" data-img="assets/faculty_emida_albino.jpg?v=20261130_v2">
@@ -323,7 +158,6 @@
                   </div>
                 </div>
 
-                <!-- 3. AZAÑES, CHANTAL C. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_chantal_azanes.jpg?v=20261130_v2" alt="AZAÑES, CHANTAL C." class="faculty-photo poster-trigger" data-img="assets/faculty_chantal_azanes.jpg?v=20261130_v2">
@@ -334,7 +168,6 @@
                   </div>
                 </div>
 
-                <!-- 4. BABELONIA, RUFA MAE D. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_rufa_mae_babelonia.jpg?v=20261130_v2" alt="BABELONIA, RUFA MAE D." class="faculty-photo poster-trigger" data-img="assets/faculty_rufa_mae_babelonia.jpg?v=20261130_v2">
@@ -345,7 +178,6 @@
                   </div>
                 </div>
 
-                <!-- 5. BORJA, MARLON O. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_marlon_borja.jpg?v=20261130_v2" alt="BORJA, MARLON O." class="faculty-photo poster-trigger" data-img="assets/faculty_marlon_borja.jpg?v=20261130_v2">
@@ -356,7 +188,6 @@
                   </div>
                 </div>
 
-                <!-- 6. DASMARIÑAS, THEA T. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_thea_dasmarinas.jpg?v=20261130_v2" alt="DASMARIÑAS, THEA T." class="faculty-photo poster-trigger" data-img="assets/faculty_thea_dasmarinas.jpg?v=20261130_v2">
@@ -367,7 +198,6 @@
                   </div>
                 </div>
 
-                <!-- 7. DINEROS, MILLANDRES JR. P. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_millandres_dineros.jpg?v=20261202_v2" alt="DINEROS, MILLANDRES JR. P." class="faculty-photo poster-trigger" data-img="assets/faculty_millandres_dineros.jpg?v=20261202_v2">
@@ -378,7 +208,6 @@
                   </div>
                 </div>
 
-                <!-- 8. ESPINA, SHARMIENE MAE P. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_sharmiene_mae_espina.jpg?v=20261130_v2" alt="ESPINA, SHARMIENE MAE P." class="faculty-photo poster-trigger" data-img="assets/faculty_sharmiene_mae_espina.jpg?v=20261130_v2">
@@ -389,7 +218,6 @@
                   </div>
                 </div>
 
-                <!-- 9. ESPIÑA, JESSA C. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_jessa_espina.jpg?v=20261130_v2" alt="ESPIÑA, JESSA C." class="faculty-photo poster-trigger" data-img="assets/faculty_jessa_espina.jpg?v=20261130_v2">
@@ -400,7 +228,6 @@
                   </div>
                 </div>
 
-                <!-- 10. HERRERO, HAZEL ANNE P. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_hazel_anne_herrero.jpg?v=20261130_v2" alt="HERRERO, HAZEL ANNE P." class="faculty-photo poster-trigger" data-img="assets/faculty_hazel_anne_herrero.jpg?v=20261130_v2">
@@ -411,7 +238,6 @@
                   </div>
                 </div>
 
-                <!-- 11. JIMENEZ, APRILLE ROSE I. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_aprille_rose_jimenez.jpg?v=20261130_v2" alt="JIMENEZ, APRILLE ROSE I." class="faculty-photo poster-trigger" data-img="assets/faculty_aprille_rose_jimenez.jpg?v=20261130_v2">
@@ -422,7 +248,6 @@
                   </div>
                 </div>
 
-                <!-- 12. MARMOL, ELEANOR A. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_eleanor_marmol.jpg?v=20261130_v2" alt="MARMOL, ELEANOR A." class="faculty-photo poster-trigger" data-img="assets/faculty_eleanor_marmol.jpg?v=20261130_v2">
@@ -433,7 +258,6 @@
                   </div>
                 </div>
 
-                <!-- 13. MOJADO, CINDY L. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_cindy_mojado.jpg?v=20261130_v2" alt="MOJADO, CINDY L." class="faculty-photo poster-trigger" data-img="assets/faculty_cindy_mojado.jpg?v=20261130_v2">
@@ -444,7 +268,6 @@
                   </div>
                 </div>
 
-                <!-- 14. MOJAR, EDITH ABEGAIL B. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_edith_abegail_mojar.jpg?v=20261130_v2" alt="MOJAR, EDITH ABEGAIL B." class="faculty-photo poster-trigger" data-img="assets/faculty_edith_abegail_mojar.jpg?v=20261130_v2">
@@ -455,7 +278,6 @@
                   </div>
                 </div>
 
-                <!-- 15. NACARIO, KAREN D. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_karen_nacario.jpg?v=20261130_v2" alt="NACARIO, KAREN D." class="faculty-photo poster-trigger" data-img="assets/faculty_karen_nacario.jpg?v=20261130_v2">
@@ -466,7 +288,6 @@
                   </div>
                 </div>
 
-                <!-- 16. OLIVARES, JAN CARLO L. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_jan_carlo_olivares.jpg?v=20261130_v2" alt="OLIVARES, JAN CARLO L." class="faculty-photo poster-trigger" data-img="assets/faculty_jan_carlo_olivares.jpg?v=20261130_v2">
@@ -477,7 +298,6 @@
                   </div>
                 </div>
 
-                <!-- 17. SAN ANDRES, BEVERLY G. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_beverly_san_andres.jpg?v=20261130_v2" alt="SAN ANDRES, BEVERLY G." class="faculty-photo poster-trigger" data-img="assets/faculty_beverly_san_andres.jpg?v=20261130_v2">
@@ -488,7 +308,6 @@
                   </div>
                 </div>
 
-                <!-- 18. SOLOSA, JUNAVEL L. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_junavel_solosa.jpg?v=20261130_v2" alt="SOLOSA, JUNAVEL L." class="faculty-photo poster-trigger" data-img="assets/faculty_junavel_solosa.jpg?v=20261130_v2">
@@ -499,7 +318,6 @@
                   </div>
                 </div>
 
-                <!-- 19. VELARDE, CYRELL R. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_cyrell_velarde.jpg?v=20261130_v2" alt="VELARDE, CYRELL R." class="faculty-photo poster-trigger" data-img="assets/faculty_cyrell_velarde.jpg?v=20261130_v2">
@@ -510,7 +328,6 @@
                   </div>
                 </div>
 
-                <!-- 20. VIÑAS, RAQUEL B. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_raquel_vinas.jpg?v=20261130_v2" alt="VIÑAS, RAQUEL B." class="faculty-photo poster-trigger" data-img="assets/faculty_raquel_vinas.jpg?v=20261130_v2">
@@ -523,11 +340,9 @@
 
               </div>
 
-              <!-- SENIOR HIGH SCHOOL (SHS) -->
               <h4 class="faculty-dept-heading" style="margin-top: 36px;"><i class="fa-solid fa-user-graduate"></i> Senior High School (SHS)</h4>
               <div class="faculty-grid">
 
-                <!-- 1. CABALQUINTO, CLARISSA M. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_clarissa_cabalquinto.jpg?v=20261130_v2" alt="CABALQUINTO, CLARISSA M." class="faculty-photo poster-trigger" data-img="assets/faculty_clarissa_cabalquinto.jpg?v=20261130_v2">
@@ -538,7 +353,6 @@
                   </div>
                 </div>
 
-                <!-- 2. CANCHELA, MARY JEAN A. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_mary_jean_canchela.jpg?v=20261201_v2" alt="CANCHELA, MARY JEAN A." class="faculty-photo poster-trigger" data-img="assets/faculty_mary_jean_canchela.jpg?v=20261201_v2">
@@ -549,7 +363,6 @@
                   </div>
                 </div>
 
-                <!-- 3. CARANDANG, RAPHA-EL B. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_rapha_el_carandang.jpg?v=20261130_v2" alt="CARANDANG, RAPHA-EL B." class="faculty-photo poster-trigger" data-img="assets/faculty_rapha_el_carandang.jpg?v=20261130_v2">
@@ -560,7 +373,6 @@
                   </div>
                 </div>
 
-                <!-- 4. CONTANTE, RAZEL B. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_razel_contante.jpg?v=20261130_v2" alt="CONTANTE, RAZEL B." class="faculty-photo poster-trigger" data-img="assets/faculty_razel_contante.jpg?v=20261130_v2">
@@ -571,7 +383,6 @@
                   </div>
                 </div>
 
-                <!-- 5. DELA TORRE, JELYN B. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_jelyn_dela_torre.jpg?v=20261130_v2" alt="DELA TORRE, JELYN B." class="faculty-photo poster-trigger" data-img="assets/faculty_jelyn_dela_torre.jpg?v=20261130_v2">
@@ -582,7 +393,6 @@
                   </div>
                 </div>
 
-                <!-- 6. ELQUIERO, MICKO A. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_micko_elquiero.jpg?v=20261130_v2" alt="ELQUIERO, MICKO A." class="faculty-photo poster-trigger" data-img="assets/faculty_micko_elquiero.jpg?v=20261130_v2">
@@ -593,7 +403,6 @@
                   </div>
                 </div>
 
-                <!-- 7. MARASIGAN, ELVIE JOY D. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_elvie_joy_marasigan.jpg?v=20261130_v2" alt="MARASIGAN, ELVIE JOY D." class="faculty-photo poster-trigger" data-img="assets/faculty_elvie_joy_marasigan.jpg?v=20261130_v2">
@@ -604,7 +413,6 @@
                   </div>
                 </div>
 
-                <!-- 8. MORADA, REYMAR R. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_reymar_morada.jpg?v=20261130_v2" alt="MORADA, REYMAR R." class="faculty-photo poster-trigger" data-img="assets/faculty_reymar_morada.jpg?v=20261130_v2">
@@ -615,7 +423,6 @@
                   </div>
                 </div>
 
-                <!-- 9. RAMIREZ, NERISSA B. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_nerissa_ramirez.jpg?v=20261130_v2" alt="RAMIREZ, NERISSA B." class="faculty-photo poster-trigger" data-img="assets/faculty_nerissa_ramirez.jpg?v=20261130_v2">
@@ -626,7 +433,6 @@
                   </div>
                 </div>
 
-                <!-- 10. RETRETA, JHONA B. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_jhona_retreta.jpg?v=20261201_v1" alt="RETRETA, JHONA B." class="faculty-photo poster-trigger" data-img="assets/faculty_jhona_retreta.jpg?v=20261201_v1">
@@ -637,7 +443,6 @@
                   </div>
                 </div>
 
-                <!-- 11. VILLANO, FURIMAE V. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_furimae_villano.jpg?v=20261201_v2" alt="VILLANO, FURIMAE V." class="faculty-photo poster-trigger" data-img="assets/faculty_furimae_villano.jpg?v=20261201_v2">
@@ -650,11 +455,9 @@
 
               </div>
 
-              <!-- ADMINISTRATIVE OFFICER -->
               <h4 class="faculty-dept-heading" style="margin-top: 36px;"><i class="fa-solid fa-users-gear"></i> Administrative Officer</h4>
               <div class="faculty-grid">
 
-                <!-- 1. HERNANDEZ, EMMANUEL V. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_emmanuel_hernandez.jpg?v=20261201_v4" alt="HERNANDEZ, EMMANUEL V." class="faculty-photo poster-trigger" data-img="assets/faculty_emmanuel_hernandez.jpg?v=20261201_v4">
@@ -665,7 +468,6 @@
                   </div>
                 </div>
 
-                <!-- 2. STA. CLARA, ANA FATIMA A. -->
                 <div class="faculty-card">
                   <div class="faculty-photo-wrap">
                     <img src="assets/faculty_ana_fatima_sta_clara.jpg?v=20261201_v3" alt="STA. CLARA, ANA FATIMA A." class="faculty-photo poster-trigger" data-img="assets/faculty_ana_fatima_sta_clara.jpg?v=20261201_v3">
@@ -686,40 +488,16 @@
     </main>
   </div>
 
-  <!-- ==============================================================
-       POSTER LIGHTBOX MODAL (Fullscreen Popup)
-       Function: Kapag ni-click ang isang announcement poster,
-       nagbubukas ang isang fullscreen dark overlay na may
-       pinalaking kopya ng poster para mas mabasa.
-       
-       Puwedeng isara sa 3 paraan:
-       1. Pindutin ang X button (Close)
-       2. I-click ang madilim na background sa labas
-       3. Pindutin ang Escape key sa keyboard
-       ============================================================== -->
   <div class="poster-modal-overlay" id="posterModal">
     <div class="poster-modal-box">
-      <!-- CLOSE BUTTON (X)
-           Function: Isinasara ang modal popup -->
       <button class="modal-close-btn" id="closePosterModal" aria-label="Close Poster">&times;</button>
 
-      <!-- MODAL IMAGE CONTAINER
-           Function: Nagha-hold ng pinalaking poster image -->
       <div class="poster-modal-img-wrap">
         <img src="assets/announcement_convergence.jpg" alt="Announcement Poster" id="modalPosterImg">
       </div>
     </div>
   </div>
 
-  <!-- ==============================================================
-       JAVASCRIPT FILE
-       Function: Nagpapatakbo ng lahat ng interactive features:
-       1. SPA View Switching (tab navigation)
-       2. Mobile hamburger menu toggle
-       3. Poster lightbox modal open/close
-       4. Keyboard accessibility (Escape key)
-       ?v= parameter: Cache buster
-       ============================================================== -->
   <script src="script.js?v=20261201_multipage"></script>
 </body>
 </html>

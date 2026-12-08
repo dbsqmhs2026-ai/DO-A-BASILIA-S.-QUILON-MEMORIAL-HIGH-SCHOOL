@@ -59,7 +59,7 @@ html, body {
    Ginagawang fullscreen viewport size (100vw x 100vh). */
 .page-wrapper {
   position: relative;
-  width: 100vw;
+  width: 100%;
   height: 100vh;
   display: flex;
   flex-direction: column;
@@ -234,7 +234,7 @@ html, body {
    Font: Poppins, bold uppercase sa glass header */
 .school-main-name {
   font-family: 'Poppins', sans-serif;
-  font-size: clamp(0.95rem, 1.65vw, 1.55rem);
+  font-size: clamp(1.35rem, 2.25vw, 2.15rem);
   font-weight: 800;
   color: #000000;
   letter-spacing: 0.6px;
@@ -317,8 +317,8 @@ html, body {
   position: absolute;
   top: 38%;
   left: 5%;
-  width: 66%;
-  max-width: 860px;
+  width: min(70%, calc(91% - 260px));
+  max-width: 975px;
   z-index: 10;
   display: flex;
   flex-direction: column;
@@ -360,7 +360,7 @@ html, body {
   -webkit-backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.7);
   border-radius: 8px;
-  padding: 18px 45px 18px 24px;
+  padding: 18px 24px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
 }
 
@@ -385,18 +385,35 @@ html, body {
 .welcome-description-box p {
   font-family: 'Open Sans', 'Poppins', sans-serif;
   color: #000000;
-  font-size: 1rem;
+  font-size: clamp(0.88rem, 1.05vw, 0.96rem);
   font-weight: 800;
   line-height: 1.5;
   margin: 0;
-  text-align: left;
+  text-align: justify;
+  text-align-last: left;
+  -webkit-hyphens: none;
+  hyphens: none;
   letter-spacing: -0.15px;
+  overflow-wrap: break-word;
   text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
 }
 
 .welcome-description-box p span {
-  display: inline-block;
-  white-space: nowrap;
+  display: inline;
+  white-space: normal;
+}
+
+.welcome-description-box p br {
+  display: none;
+}
+
+@media (min-width: 1320px) {
+  .welcome-description-box p {
+    font-size: 1rem;
+    text-align-last: justify;
+    -webkit-hyphens: none;
+    hyphens: none;
+  }
 }
 
 /* RIGHT SIDE: D-B-S-Q-M-H-S VALUES SECTION
@@ -466,6 +483,10 @@ html, body {
   font-family: 'Poppins', sans-serif;
   font-weight: 800;
   font-size: 1.15rem;
+  line-height: 1;
+  text-align: center;
+  padding: 0;
+  box-sizing: border-box;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -931,15 +952,19 @@ html, body {
   display: flex;
   align-items: flex-start;
   gap: 22px;
+  width: 100%;
+  max-width: 100%;
   padding: 18px 20px;
   background: #ffffff;
   border: 1px solid #e2e8f0;
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
 }
 
 .academics-level-thumb {
   width: 380px;
+  max-width: 100%;
   aspect-ratio: 4 / 2.85;
   flex-shrink: 0;
   border-radius: 10px;
@@ -1018,7 +1043,7 @@ html, body {
   position: relative;
   width: 100%;
   height: 100%;
-  padding: 0;
+  padding: 0 0 28px 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1120,7 +1145,7 @@ html, body {
    at puwedeng i-click para lumipat nang direkta. */
 .gallery-dots {
   position: absolute;
-  bottom: 10px;
+  bottom: 4px;
   left: 50%;
   transform: translateX(-50%);
   display: flex;
@@ -1458,7 +1483,7 @@ html, body {
 @media (max-width: 1280px) and (min-width: 992px) {
   .header-container-wrapper {
     top: 44px;
-    max-width: 860px;
+    max-width: 940px;
   }
 
   .school-logo-overlap {
@@ -1472,7 +1497,7 @@ html, body {
   }
 
   .school-main-name {
-    font-size: 1.65rem;
+    font-size: clamp(1.35rem, 2.2vw, 1.9rem);
   }
 
   .school-sub-name {
@@ -1481,22 +1506,23 @@ html, body {
 
   .left-welcome-section {
     top: 36%;
-    width: 46%;
+    width: min(70%, calc(91% - 255px));
   }
 
   .welcome-text {
-    font-size: 2.2rem;
+    font-size: 2rem;
   }
 
   .right-values-section {
     top: 30%;
-    width: 44%;
+    width: auto;
+    max-width: 260px;
   }
 
   .circle-badge {
-    width: 40px;
-    height: 40px;
-    font-size: 1.35rem;
+    width: 36px;
+    height: 36px;
+    font-size: 1.15rem;
   }
 
   .value-text {
@@ -1659,10 +1685,16 @@ html, body {
     width: 92% !important;
     max-width: none !important;
     margin: 20px auto 15px auto !important;
+    align-items: center !important;
+    display: flex !important;
+    flex-direction: column !important;
+    text-align: center !important;
   }
 
   .welcome-banner {
-    margin-left: 0 !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    align-self: center !important;
   }
 
   .welcome-description-box {
@@ -1670,11 +1702,20 @@ html, body {
     clip-path: none !important;
     border-radius: 8px !important;
     border: 1px solid rgba(255, 255, 255, 0.7) !important;
+    text-align: center !important;
   }
 
-  /* Sa ≤991px, natural flow din ang text */
+  /* Sa ≤991px, centered na ang text */
   .welcome-description-box p {
+    font-size: clamp(0.86rem, 1.8vw, 0.95rem) !important;
+    font-weight: 600 !important;
+    line-height: 1.55 !important;
+    letter-spacing: 0 !important;
     white-space: normal !important;
+    text-align: center !important;
+    text-align-last: center !important;
+    -webkit-hyphens: none !important;
+    hyphens: none !important;
   }
 
   .welcome-description-box p span {
@@ -1696,10 +1737,16 @@ html, body {
     align-items: center !important;
     display: flex !important;
     flex-direction: column !important;
+    text-align: center !important;
   }
 
   .values-list {
     align-items: center !important;
+    padding-left: 18px !important;
+  }
+
+  .value-item {
+    align-self: center !important;
   }
 
   /* SVG wave line: Tinatago sa mobile */
@@ -1810,8 +1857,14 @@ html, body {
     gap: 16px;
   }
 
+  .academics-level-card {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
   .academics-level-thumb {
-    width: 280px;
+    width: 100% !important;
+    max-width: 100% !important;
   }
 }
 
@@ -1890,10 +1943,11 @@ html, body {
 
   /* Sa mobile: tanggalin ang forced line breaks, natural flow na lang ang text */
   .welcome-description-box p {
-    font-size: 0.92rem !important;
-    font-weight: 700 !important;
+    font-size: 0.86rem !important;
+    font-weight: 600 !important;
     text-align: justify !important;
-    text-justify: inter-word !important;
+    -webkit-hyphens: auto !important;
+    hyphens: auto !important;
     line-height: 1.55 !important;
     letter-spacing: 0 !important;
     white-space: normal !important;
@@ -1916,6 +1970,7 @@ html, body {
     width: 30px !important;
     height: 30px !important;
     font-size: 1rem !important;
+    line-height: 1 !important;
   }
 
   .value-item {
@@ -1943,11 +1998,20 @@ html, body {
   }
 
   .academics-level-card {
-    flex-direction: column;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    padding: 12px !important;
+    gap: 14px !important;
   }
 
   .academics-level-thumb {
-    width: 100%;
+    width: 100% !important;
+    max-width: 100% !important;
+    flex-shrink: 1 !important;
+  }
+
+  .about-block {
+    padding: 14px 12px !important;
   }
 
   /* Gallery Carousel: Mas compact na padding sa phone */
@@ -1978,5 +2042,23 @@ html, body {
   /* About scroll body: Mas maliit na padding */
   .about-scroll-body {
     padding: 14px !important;
+  }
+}
+
+/* --- SHORT VIEWPORT / HEAVY ZOOM SAFETY (Desktop height <= 470px) --- */
+@media (max-height: 470px) and (min-width: 992px) {
+  html, body {
+    overflow-y: auto;
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .page-wrapper {
+    height: auto;
+    min-height: 470px;
+  }
+
+  .hero-screen {
+    min-height: 470px;
   }
 }

@@ -1,89 +1,29 @@
-<!-- ======================================================================
-     DOÑA BASILIA S. QUILON MEMORIAL HIGH SCHOOL (DBSQMHS) - WEBSITE
-     Function / Purpose:
-       Bahagi ng multi-page school website ng DBSQMHS.
-       Magkakahiwalay na HTML pages ang bawat tab sa navigation:
-       - index.html         (Home)
-       - about.html         (About Us + List of Teachers)
-       - academics.html     (Academics)
-       - announcements.html (Announcements)
-       - gallery.html       (Gallery)
-       - contact.html       (Contact Us)
-     ====================================================================== -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Character encoding: UTF-8 para sa Filipino characters tulad ng Ñ -->
   <meta charset="UTF-8">
 
-  <!-- Responsive viewport: Nag-aadjust ng layout depende sa laki ng screen (phone, tablet, laptop) -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Title ng page na lumalabas sa browser tab -->
   <title>Contact Us | Doña Basilia S. Quilon Memorial High School</title>
 
-  <!-- ==============================================
-       EXTERNAL FONTS (Google Fonts CDN)
-       Function: Kinukuha ang 3 opisyal na font mula sa Google Fonts:
-       1. Inter — para sa top navigation menu links (clean, modern, sleek)
-       2. Poppins — para sa school name header, WELCOME banner, badges, headings, at body text
-       3. Open Sans — para sa welcome box message, values text, roles, at contact labels
-       ============================================== -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-  <!-- ==============================================
-       FONT AWESOME ICONS (CDN)
-       Function: Nagbibigay ng mga icon tulad ng:
-       - fa-location-dot (📍 para sa address)
-       - fa-envelope (✉️ para sa email)
-       - fa-facebook-f (📘 para sa Facebook page)
-       ============================================== -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-  <!-- ==============================================
-       CUSTOM STYLESHEET (Local CSS File)
-       Function: Lahat ng styling/design ng website —
-       kulay, laki ng text, layout, responsive design, animations
-       ?v= parameter: Cache buster para ma-refresh agad sa browser
-       ============================================== -->
-  <link rel="stylesheet" href="styles.css?v=20261203_3fonts">
+  <link rel="stylesheet" href="styles.css?v=20261205_v10">
 </head>
 <body>
 
-  <!-- ==============================================================
-       PAGE WRAPPER (Fullscreen Container)
-       Function: Bumabalot sa buong website.
-       Ginagawang fullscreen (100vw x 100vh) ang layout para
-       maging tulad ng isang presentation slide ang bawat view.
-       ============================================================== -->
   <div class="page-wrapper">
 
-    <!-- ============================================================
-         TOP NAVIGATION BAR
-         Function: Ang menu bar sa pinaka-itaas ng website.
-         May 6 na link: HOME, ABOUT US, ACADEMICS, ANNOUNCEMENTS,
-         GALLERY, at CONTACT US.
-         Sa mobile/tablet, nagiging hamburger menu (3 guhit).
-         ============================================================ -->
     <nav class="top-nav">
 
-      <!-- HAMBURGER MENU BUTTON (Mobile Only)
-           Function: Lumilitaw lamang sa maliliit na screen (phone/tablet).
-           Kapag pinindot, nagbubukas ng dropdown drawer menu.
-           Ang 3 <span class="bar"> ay ang 3 horizontal lines ng hamburger icon. -->
       <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Navigation Menu">
-        <span class="bar"></span> <!-- Itaas na guhit -->
-        <span class="bar"></span> <!-- Gitna na guhit -->
-        <span class="bar"></span> <!-- Ibaba na guhit -->
-      </button>
+        <span class="bar"></span>        <span class="bar"></span>        <span class="bar"></span>      </button>
 
-      <!-- NAVIGATION LINKS LIST
-           Function: Ang listahan ng 6 na clickable tabs.
-           Ang 'data-target' attribute ay nagsasabi sa JavaScript
-           kung aling page-view ang ipapakita.
-           Ang 'active' class ay nagma-mark kung aling tab ang kasalukuyang napili. -->
       <ul class="nav-links" id="navLinks">
         <li><a href="index.html" class="nav-link">HOME</a></li>
         <li><a href="about.html" class="nav-link">ABOUT US</a></li>
@@ -94,38 +34,15 @@
       </ul>
     </nav>
 
-    <!-- ============================================================
-         MAIN CONTENT AREA (Hero Screen)
-         Function: Ang pangunahing lugar kung saan lumalabas ang
-         background photo ng school gate at ang lahat ng mga views.
-         ============================================================ -->
     <main class="hero-screen">
 
-      <!-- BACKGROUND IMAGE (School Gate Photo)
-           Function: Full-screen na background image ng harapan ng paaralan.
-           Naka-object-fit: cover para pumuno ng buong screen nang walang distortion. -->
       <img src="assets/school_gate_full.jpg?v=20261127_bg_blurred" alt="Doña Basilia S. Quilon Memorial High School Gate" class="bg-gate">
 
-      <!-- ==========================================================
-           HEADER SECTION (Logo + School Name)
-           Function: Ang glassmorphic (frosted glass effect) na header
-           na naglalaman ng:
-           1. School logo (overlapping sa kaliwa)
-           2. School name: "DOÑA BASILIA S. QUILON" at "MEMORIAL HIGH SCHOOL"
-           Palaging visible ito sa lahat ng views/tabs.
-           ========================================================== -->
       <div class="header-container-wrapper">
-        <!-- School Logo (Overlapping Style)
-             Function: Naka-overlap sa kaliwa ng glass header box.
-             margin-right: -48px sa CSS ang nagpapalabas sa overlap effect. -->
         <img src="assets/logo.png" alt="DBSQMHS Logo" class="school-logo-overlap">
 
-        <!-- Glass Header Box (Translucent Card)
-             Function: Ang semi-transparent na kahon sa likod ng school name.
-             Gumagamit ng backdrop-filter: blur() para sa frosted glass effect. -->
         <div class="glass-header-box">
           <div class="school-title-area">
-            <!-- School Name: 1 line sa desktop, 2 balanced lines sa mobile via span -->
             <h1 class="school-main-name">
               <span class="title-part-1">DOÑA BASILIA S. QUILON</span>
               <span class="title-part-2">MEMORIAL HIGH SCHOOL</span>
@@ -134,42 +51,17 @@
         </div>
       </div>
 
-      <!-- ==========================================================
-           VIEW 5: CONTACT US
-           Function: Nagpapakita ng 3 opisyal na contact information
-           ng paaralan sa compact na card format.
-           
-           CONTACTS (from user):
-           1. School Address: Bagong Sirang, Pili Camarines Sur
-           2. Email: 309719@deped.gov.ph
-           3. Facebook Page: Doña Basilia S. Quilon Memorial High School - 309719
-           
-           WALANG send message form — per request ng user.
-           ========================================================== -->
       <div class="page-view active" id="contact-view">
 
-        <!-- CONTACT CONTAINER CARD
-             Function: Compact na glassmorphic card (max-width: 560px)
-             na naka-centered sa screen -->
         <div class="contact-container-card">
           <div class="contact-scroll-body">
             
-            <!-- CONTACT CARD SIMPLE
-                 Function: Ang simple na wrapper ng 3 contact items.
-                 Walang form, walang extra sections — contacts lang. -->
             <div class="contact-card-simple">
 
-              <!-- CONTACTS HEADING
-                   Font: Poppins ExtraBold -->
               <h3 class="contact-section-heading">CONTACTS</h3>
 
-              <!-- CONTACT CARDS STACK
-                   Function: Vertical stack ng 3 info cards -->
               <div class="contact-cards-stack">
 
-                <!-- CONTACT INFO CARD 1: School Address
-                     Icon: fa-location-dot (📍 pin marker)
-                     Function: Ipinapakita ang physical address ng paaralan -->
                 <div class="c-info-card">
                   <div class="c-card-icon"><i class="fa-solid fa-location-dot"></i></div>
                   <div class="c-card-content">
@@ -178,9 +70,6 @@
                   </div>
                 </div>
 
-                <!-- CONTACT INFO CARD 2: Email Address
-                     Icon: fa-envelope (✉️ mail icon)
-                     Function: Clickable mailto link na magbubukas ng email client -->
                 <div class="c-info-card">
                   <div class="c-card-icon"><i class="fa-solid fa-envelope"></i></div>
                   <div class="c-card-content">
@@ -189,11 +78,6 @@
                   </div>
                 </div>
 
-                <!-- CONTACT INFO CARD 3: Facebook Page
-                     Icon: fa-facebook-f (📘 FB logo, puti sa blue circle)
-                     Function: Clickable link papunta sa opisyal na FB page ng DBSQMHS
-                     target="_blank": Nagbubukas sa bagong tab
-                     rel="noopener": Security measure para sa external links -->
                 <div class="c-info-card">
                   <div class="c-card-icon fb-icon"><i class="fa-brands fa-facebook-f"></i></div>
                   <div class="c-card-content">
@@ -211,40 +95,16 @@
     </main>
   </div>
 
-  <!-- ==============================================================
-       POSTER LIGHTBOX MODAL (Fullscreen Popup)
-       Function: Kapag ni-click ang isang announcement poster,
-       nagbubukas ang isang fullscreen dark overlay na may
-       pinalaking kopya ng poster para mas mabasa.
-       
-       Puwedeng isara sa 3 paraan:
-       1. Pindutin ang X button (Close)
-       2. I-click ang madilim na background sa labas
-       3. Pindutin ang Escape key sa keyboard
-       ============================================================== -->
   <div class="poster-modal-overlay" id="posterModal">
     <div class="poster-modal-box">
-      <!-- CLOSE BUTTON (X)
-           Function: Isinasara ang modal popup -->
       <button class="modal-close-btn" id="closePosterModal" aria-label="Close Poster">&times;</button>
 
-      <!-- MODAL IMAGE CONTAINER
-           Function: Nagha-hold ng pinalaking poster image -->
       <div class="poster-modal-img-wrap">
         <img src="assets/announcement_convergence.jpg" alt="Announcement Poster" id="modalPosterImg">
       </div>
     </div>
   </div>
 
-  <!-- ==============================================================
-       JAVASCRIPT FILE
-       Function: Nagpapatakbo ng lahat ng interactive features:
-       1. SPA View Switching (tab navigation)
-       2. Mobile hamburger menu toggle
-       3. Poster lightbox modal open/close
-       4. Keyboard accessibility (Escape key)
-       ?v= parameter: Cache buster
-       ============================================================== -->
   <script src="script.js?v=20261201_multipage"></script>
 </body>
 </html>

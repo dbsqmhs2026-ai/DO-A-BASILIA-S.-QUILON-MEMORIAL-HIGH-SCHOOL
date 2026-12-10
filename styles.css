@@ -11,21 +11,19 @@
      - Poster lightbox modal styling
      - Mobile hamburger menu drawer
 
-   FONTS USED (MGA OPISYAL NA FONT):
+   FONTS USED (MGA OPISYAL NA 3 FONTS):
      1. Inter — Para sa navigation menu links sa itaas (malinis, moderno, at sleek)
-     2. Anton — Para sa WELCOME ribbon banner, section badges, at headings
-     3. Noto Serif ExtraCondensed — Para sa opisyal na pangalan ng paaralan (formal at elegant)
-     4. Poppins — Para sa pangkalahatang body text at About Us lead text (bilog, magiliw, school-friendly)
-     5. Open Sans — Para sa welcome description box, values ribbons text, at contact details (malinaw at madaling basahin)
+     2. Poppins — Para sa school name header, WELCOME banner, badges, headings, at default body text
+     3. Open Sans — Para sa welcome description box, values ribbons text, roles, at contact details
    ============================================================================== */
 
 
 /* ==============================================================================
    SECTION 1: GOOGLE FONTS IMPORT (Backup/Fallback)
-   Function: Kinukuha ang mga font families (Anton, Inter, Noto Serif, Open Sans, Poppins) mula sa Google Fonts CDN.
+   Function: Kinukuha ang 3 opisyal na font families (Inter, Open Sans, Poppins) mula sa Google Fonts CDN.
    Ginagamit bilang fallback kung hindi nag-load ang <link> sa HTML <head>.
    ============================================================================== */
-@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Noto+Serif:ital,wdth,wght@0,62.5..100,400..900;1,62.5..100,400..900&family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap');
 
 
 /* ==============================================================================
@@ -61,7 +59,7 @@ html, body {
    Ginagawang fullscreen viewport size (100vw x 100vh). */
 .page-wrapper {
   position: relative;
-  width: 100vw;
+  width: 100%;
   height: 100vh;
   display: flex;
   flex-direction: column;
@@ -233,12 +231,10 @@ html, body {
 }
 
 /* SCHOOL MAIN NAME (DOÑA BASILIA S. QUILON MEMORIAL HIGH SCHOOL)
-   Font: Noto Serif ExtraCondensed, compressed look tulad ng Canva design */
+   Font: Poppins, bold uppercase sa glass header */
 .school-main-name {
-  font-family: 'Noto Serif ExtraCondensed', 'Noto Serif', 'Times New Roman', serif;
-  font-stretch: extra-condensed;
-  font-variation-settings: 'wdth' 62.5;
-  font-size: clamp(1.1rem, 2.1vw, 2.05rem);
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(1.35rem, 2.25vw, 2.15rem);
   font-weight: 800;
   color: #000000;
   letter-spacing: 0.6px;
@@ -321,8 +317,8 @@ html, body {
   position: absolute;
   top: 38%;
   left: 5%;
-  width: 66%;
-  max-width: 860px;
+  width: min(70%, calc(91% - 260px));
+  max-width: 975px;
   z-index: 10;
   display: flex;
   flex-direction: column;
@@ -345,10 +341,11 @@ html, body {
 }
 
 /* WELCOME TEXT
-   Font: Anton (Impact style), mas compact na 2.0rem size, white with dark shadow. */
+   Font: Poppins ExtraBold, mas compact na 2.0rem size, white with dark shadow. */
 .welcome-text {
-  font-family: 'Anton', 'Impact', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 2.0rem;
+  font-weight: 800;
   letter-spacing: 3px;
   color: #ffffff;
   text-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
@@ -363,7 +360,7 @@ html, body {
   -webkit-backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.7);
   border-radius: 8px;
-  padding: 18px 45px 18px 24px;
+  padding: 18px 24px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
 }
 
@@ -388,18 +385,35 @@ html, body {
 .welcome-description-box p {
   font-family: 'Open Sans', 'Poppins', sans-serif;
   color: #000000;
-  font-size: 1rem;
+  font-size: clamp(0.88rem, 1.05vw, 0.96rem);
   font-weight: 800;
   line-height: 1.5;
   margin: 0;
-  text-align: left;
+  text-align: justify;
+  text-align-last: left;
+  -webkit-hyphens: none;
+  hyphens: none;
   letter-spacing: -0.15px;
+  overflow-wrap: break-word;
   text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
 }
 
 .welcome-description-box p span {
-  display: inline-block;
-  white-space: nowrap;
+  display: inline;
+  white-space: normal;
+}
+
+.welcome-description-box p br {
+  display: none;
+}
+
+@media (min-width: 1320px) {
+  .welcome-description-box p {
+    font-size: 1rem;
+    text-align-last: justify;
+    -webkit-hyphens: none;
+    hyphens: none;
+  }
 }
 
 /* RIGHT SIDE: D-B-S-Q-M-H-S VALUES SECTION
@@ -458,7 +472,7 @@ html, body {
 
 /* CIRCLE BADGE (D, B, S, Q, M, H, S Letters)
    Function: Mas compact na bilog na badge (36px sa halip na 44px).
-   Font: Anton, 1.2rem, naka-center ang letra. */
+   Font: Poppins ExtraBold, 1.15rem, naka-center ang letra. */
 .circle-badge {
   width: 36px;
   height: 36px;
@@ -466,8 +480,13 @@ html, body {
   border: 2px solid #0284c7;
   border-radius: 50%;      /* Perpektong bilog */
   color: #000000;
-  font-family: 'Anton', 'Impact', sans-serif;
-  font-size: 1.2rem;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 800;
+  font-size: 1.15rem;
+  line-height: 1;
+  text-align: center;
+  padding: 0;
+  box-sizing: border-box;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -578,11 +597,11 @@ html, body {
 }
 
 /* ABOUT SECTION HEADING (Profile, Mission, Vision, History)
-   Font: Anton, uppercase, sky blue color */
+   Font: Poppins ExtraBold, uppercase, sky blue color */
 .about-section-heading {
-  font-family: 'Anton', 'Impact', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 1.25rem;
-  font-weight: normal;
+  font-weight: 800;
   color: #0284c7;
   letter-spacing: 1px;
   text-transform: uppercase;
@@ -639,11 +658,11 @@ html, body {
 }
 
 /* CORE VALUES HEADING
-   Font: Anton, uppercase, dark blue */
+   Font: Poppins ExtraBold, uppercase, dark blue */
 .core-values-heading {
-  font-family: 'Anton', 'Impact', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 1.05rem;
-  font-weight: normal;
+  font-weight: 800;
   color: #0369a1;
   text-transform: uppercase;
   letter-spacing: 1px;
@@ -699,7 +718,7 @@ html, body {
 
 
 /* ==============================================================================
-   SECTION 8.1: FACULTY & STAFF SECTION (About Us)
+   SECTION 8.1: LIST OF TEACHERS SECTION (About Us)
    Function: Modern institutional card layout katulad ng university faculty/top-achiever cards:
    - Malaking rounded image container sa itaas
    - Malinis na puting card na may subtle border sa ilalim
@@ -707,6 +726,46 @@ html, body {
    ============================================================================== */
 .faculty-block {
   margin-top: 15px;
+}
+
+.faculty-dept-heading {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #0c4a6e;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  margin: 22px 0 14px 0;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e0f2fe;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.faculty-dept-heading i {
+  color: #0284c7;
+  font-size: 1rem;
+}
+
+.faculty-dept-heading-center {
+  justify-content: center;
+  text-align: center;
+}
+
+.faculty-head-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.faculty-head-card {
+  width: 100%;
+  max-width: 260px;
+}
+
+.faculty-head-card .faculty-info {
+  text-align: center;
 }
 
 .faculty-grid {
@@ -830,18 +889,24 @@ html, body {
 /* POSTERS GRID LAYOUT
    Function: 2-column grid para magkatabi ang mga poster.
    Sa mobile, magiging 1-column (via media query). */
-.announcements-posters-grid {
+.announcements-posters-grid,
+.academics-photos-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 22px;
   align-items: stretch;
 }
 
+.academics-photos-grid {
+  margin-top: 16px;
+}
+
 /* POSTER CARD (Individual Poster Container)
-   Function: Ang frame ng bawat poster image.
+   Function: Ang frame ng bawat poster/academics image.
    aspect-ratio: 960/678 — Ang eksaktong ratio ng Canva poster images.
    cursor: pointer — Nagbabago ang cursor para malinaw na clickable ito. */
-.poster-card {
+.poster-card,
+.academics-photo-card {
   aspect-ratio: 960 / 678;
   width: 100%;
   border-radius: 10px;
@@ -853,9 +918,14 @@ html, body {
   cursor: pointer;
 }
 
+.academics-photo-card {
+  aspect-ratio: 4 / 3;
+}
+
 /* POSTER CARD HOVER EFFECT
    Function: Umangat ng 4px at mas matinding shadow kapag hovered. */
-.poster-card:hover {
+.poster-card:hover,
+.academics-photo-card:hover {
   transform: translateY(-4px);
   box-shadow: 0 14px 32px rgba(2, 132, 199, 0.35);
 }
@@ -868,6 +938,74 @@ html, body {
   display: block;
   object-fit: cover;
   object-position: center;
+}
+
+/* ACADEMICS: GRADE LEVELS & CURRICULUM CARDS (View 3) */
+.academics-levels-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.academics-level-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  width: 100%;
+  max-width: 100%;
+  padding: 18px 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+}
+
+.academics-level-thumb {
+  width: 380px;
+  max-width: 100%;
+  aspect-ratio: 4 / 2.85;
+  flex-shrink: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transition: transform 0.25s ease;
+}
+
+.academics-level-thumb:hover {
+  transform: translateY(-3px);
+}
+
+.academics-level-info {
+  flex: 1;
+}
+
+.academics-level-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: #0284c7;
+  margin-bottom: 6px;
+}
+
+.academics-bullet-list {
+  padding-left: 20px;
+  margin: 6px 0 8px 0;
+  font-family: 'Open Sans', 'Poppins', sans-serif;
+  font-size: 0.94rem;
+  color: #1e293b;
+  line-height: 1.65;
+}
+
+.academics-level-note {
+  font-family: 'Open Sans', 'Poppins', sans-serif;
+  font-size: 0.88rem;
+  font-style: italic;
+  color: #475569;
+  line-height: 1.5;
+  margin-top: 6px;
 }
 
 
@@ -905,7 +1043,7 @@ html, body {
   position: relative;
   width: 100%;
   height: 100%;
-  padding: 0;
+  padding: 0 0 28px 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1007,7 +1145,7 @@ html, body {
    at puwedeng i-click para lumipat nang direkta. */
 .gallery-dots {
   position: absolute;
-  bottom: 10px;
+  bottom: 4px;
   left: 50%;
   transform: translateX(-50%);
   display: flex;
@@ -1084,10 +1222,11 @@ html, body {
 }
 
 /* CONTACTS HEADING
-   Font: Anton, sky blue, uppercase */
+   Font: Poppins ExtraBold, sky blue, uppercase */
 .contact-section-heading {
-  font-family: 'Anton', 'Impact', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 1.25rem;
+  font-weight: 800;
   color: #0284c7;
   letter-spacing: 1px;
   text-transform: uppercase;
@@ -1344,7 +1483,7 @@ html, body {
 @media (max-width: 1280px) and (min-width: 992px) {
   .header-container-wrapper {
     top: 44px;
-    max-width: 860px;
+    max-width: 940px;
   }
 
   .school-logo-overlap {
@@ -1358,7 +1497,7 @@ html, body {
   }
 
   .school-main-name {
-    font-size: 1.65rem;
+    font-size: clamp(1.35rem, 2.2vw, 1.9rem);
   }
 
   .school-sub-name {
@@ -1367,22 +1506,23 @@ html, body {
 
   .left-welcome-section {
     top: 36%;
-    width: 46%;
+    width: min(70%, calc(91% - 255px));
   }
 
   .welcome-text {
-    font-size: 2.2rem;
+    font-size: 2rem;
   }
 
   .right-values-section {
     top: 30%;
-    width: 44%;
+    width: auto;
+    max-width: 260px;
   }
 
   .circle-badge {
-    width: 40px;
-    height: 40px;
-    font-size: 1.35rem;
+    width: 36px;
+    height: 36px;
+    font-size: 1.15rem;
   }
 
   .value-text {
@@ -1545,10 +1685,16 @@ html, body {
     width: 92% !important;
     max-width: none !important;
     margin: 20px auto 15px auto !important;
+    align-items: center !important;
+    display: flex !important;
+    flex-direction: column !important;
+    text-align: center !important;
   }
 
   .welcome-banner {
-    margin-left: 0 !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    align-self: center !important;
   }
 
   .welcome-description-box {
@@ -1556,11 +1702,20 @@ html, body {
     clip-path: none !important;
     border-radius: 8px !important;
     border: 1px solid rgba(255, 255, 255, 0.7) !important;
+    text-align: center !important;
   }
 
-  /* Sa ≤991px, natural flow din ang text */
+  /* Sa ≤991px, centered na ang text */
   .welcome-description-box p {
+    font-size: clamp(0.86rem, 1.8vw, 0.95rem) !important;
+    font-weight: 600 !important;
+    line-height: 1.55 !important;
+    letter-spacing: 0 !important;
     white-space: normal !important;
+    text-align: center !important;
+    text-align-last: center !important;
+    -webkit-hyphens: none !important;
+    hyphens: none !important;
   }
 
   .welcome-description-box p span {
@@ -1582,10 +1737,16 @@ html, body {
     align-items: center !important;
     display: flex !important;
     flex-direction: column !important;
+    text-align: center !important;
   }
 
   .values-list {
     align-items: center !important;
+    padding-left: 18px !important;
+  }
+
+  .value-item {
+    align-self: center !important;
   }
 
   /* SVG wave line: Tinatago sa mobile */
@@ -1689,10 +1850,21 @@ html, body {
     font-size: 1.25rem;
   }
 
-  /* Posters: 2-column sa tablets */
-  .announcements-posters-grid {
+  /* Posters & Academics Photos: 2-column sa tablets */
+  .announcements-posters-grid,
+  .academics-photos-grid {
     grid-template-columns: repeat(2, 1fr) !important;
     gap: 16px;
+  }
+
+  .academics-level-card {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .academics-level-thumb {
+    width: 100% !important;
+    max-width: 100% !important;
   }
 }
 
@@ -1771,10 +1943,11 @@ html, body {
 
   /* Sa mobile: tanggalin ang forced line breaks, natural flow na lang ang text */
   .welcome-description-box p {
-    font-size: 0.92rem !important;
-    font-weight: 700 !important;
+    font-size: 0.86rem !important;
+    font-weight: 600 !important;
     text-align: justify !important;
-    text-justify: inter-word !important;
+    -webkit-hyphens: auto !important;
+    hyphens: auto !important;
     line-height: 1.55 !important;
     letter-spacing: 0 !important;
     white-space: normal !important;
@@ -1797,6 +1970,7 @@ html, body {
     width: 30px !important;
     height: 30px !important;
     font-size: 1rem !important;
+    line-height: 1 !important;
   }
 
   .value-item {
@@ -1816,10 +1990,28 @@ html, body {
     font-size: 0.85rem !important;
   }
 
-  /* Announcements: 1-column sa phone (mas mabasa ang mga larawan) */
-  .announcements-posters-grid {
+  /* Announcements & Academics Photos: 1-column sa phone */
+  .announcements-posters-grid,
+  .academics-photos-grid {
     grid-template-columns: 1fr !important;
     gap: 16px !important;
+  }
+
+  .academics-level-card {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    padding: 12px !important;
+    gap: 14px !important;
+  }
+
+  .academics-level-thumb {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex-shrink: 1 !important;
+  }
+
+  .about-block {
+    padding: 14px 12px !important;
   }
 
   /* Gallery Carousel: Mas compact na padding sa phone */
@@ -1850,5 +2042,23 @@ html, body {
   /* About scroll body: Mas maliit na padding */
   .about-scroll-body {
     padding: 14px !important;
+  }
+}
+
+/* --- SHORT VIEWPORT / HEAVY ZOOM SAFETY (Desktop height <= 470px) --- */
+@media (max-height: 470px) and (min-width: 992px) {
+  html, body {
+    overflow-y: auto;
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .page-wrapper {
+    height: auto;
+    min-height: 470px;
+  }
+
+  .hero-screen {
+    min-height: 470px;
   }
 }

@@ -1,139 +1,48 @@
-<!-- ======================================================================
-     DOÑA BASILIA S. QUILON MEMORIAL HIGH SCHOOL (DBSQMHS) - WEBSITE
-     File: index.html
-     Function / Purpose:
-       Ito ang pangunahing HTML file ng school website.
-       Naglalaman ng lahat ng structure/layout ng website
-       gamit ang Single-Page Application (SPA) format —
-       ibig sabihin, isang HTML file lang pero may iba't-ibang
-       "views" (tabs) na lumalabas kapag pinindot ang navigation.
-
-     Mga View/Tab:
-       1. HOME — Welcome page na may WELCOME ribbon at D-B-S-Q-M-H-S values
-       2. ABOUT US — School Profile, Mission, Vision, Core Values, History
-       3. ACADEMICS — (Placeholder, puwedeng dagdagan)
-       4. ANNOUNCEMENTS — 4 na poster ng school announcements
-       5. GALLERY — (Placeholder, puwedeng dagdagan)
-       6. CONTACT US — School Address, Email, at Facebook Page
-     ====================================================================== -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Character encoding: UTF-8 para sa Filipino characters tulad ng Ñ -->
   <meta charset="UTF-8">
 
-  <!-- Responsive viewport: Nag-aadjust ng layout depende sa laki ng screen (phone, tablet, laptop) -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Title ng page na lumalabas sa browser tab -->
-  <title>Development of School Content Management System for Doña Basilia S. Quilon Memorial High School</title>
+  <title>Doña Basilia S. Quilon Memorial High School | Home</title>
 
-  <!-- ==============================================
-       EXTERNAL FONTS (Google Fonts CDN)
-       Function: Kinukuha ang mga opisyal na font mula sa Google Fonts:
-       1. Inter — para sa top navigation menu links (clean, modern, sleek)
-       2. Anton — para sa WELCOME ribbon at badges
-       3. Noto Serif (Extra Condensed) — para sa school name header
-       4. Poppins — para sa pangkalahatang body text at about section (friendly at modern)
-       5. Open Sans — para sa welcome box message, values text, at contact labels (malinaw at readable)
-       ============================================== -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Noto+Serif:ital,wdth,wght@0,62.5..100,400..900;1,62.5..100,400..900&family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-  <!-- ==============================================
-       FONT AWESOME ICONS (CDN)
-       Function: Nagbibigay ng mga icon tulad ng:
-       - fa-location-dot (📍 para sa address)
-       - fa-envelope (✉️ para sa email)
-       - fa-facebook-f (📘 para sa Facebook page)
-       ============================================== -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-  <!-- ==============================================
-       CUSTOM STYLESHEET (Local CSS File)
-       Function: Lahat ng styling/design ng website —
-       kulay, laki ng text, layout, responsive design, animations
-       ?v= parameter: Cache buster para ma-refresh agad sa browser
-       ============================================== -->
-  <link rel="stylesheet" href="styles.css?v=20261130_ncf_style_faculty_cards">
+  <link rel="stylesheet" href="styles.css?v=20261205_v10">
 </head>
 <body>
 
-  <!-- ==============================================================
-       PAGE WRAPPER (Fullscreen Container)
-       Function: Bumabalot sa buong website.
-       Ginagawang fullscreen (100vw x 100vh) ang layout para
-       maging tulad ng isang presentation slide ang bawat view.
-       ============================================================== -->
   <div class="page-wrapper">
 
-    <!-- ============================================================
-         TOP NAVIGATION BAR
-         Function: Ang menu bar sa pinaka-itaas ng website.
-         May 6 na link: HOME, ABOUT US, ACADEMICS, ANNOUNCEMENTS,
-         GALLERY, at CONTACT US.
-         Sa mobile/tablet, nagiging hamburger menu (3 guhit).
-         ============================================================ -->
     <nav class="top-nav">
 
-      <!-- HAMBURGER MENU BUTTON (Mobile Only)
-           Function: Lumilitaw lamang sa maliliit na screen (phone/tablet).
-           Kapag pinindot, nagbubukas ng dropdown drawer menu.
-           Ang 3 <span class="bar"> ay ang 3 horizontal lines ng hamburger icon. -->
       <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Navigation Menu">
-        <span class="bar"></span> <!-- Itaas na guhit -->
-        <span class="bar"></span> <!-- Gitna na guhit -->
-        <span class="bar"></span> <!-- Ibaba na guhit -->
-      </button>
+        <span class="bar"></span>        <span class="bar"></span>        <span class="bar"></span>      </button>
 
-      <!-- NAVIGATION LINKS LIST
-           Function: Ang listahan ng 6 na clickable tabs.
-           Ang 'data-target' attribute ay nagsasabi sa JavaScript
-           kung aling page-view ang ipapakita.
-           Ang 'active' class ay nagma-mark kung aling tab ang kasalukuyang napili. -->
       <ul class="nav-links" id="navLinks">
-        <li><a href="#home" class="nav-link active" data-target="home-view">HOME</a></li>
-        <li><a href="#about" class="nav-link" data-target="about-view">ABOUT US</a></li>
-        <li><a href="#academics" class="nav-link" data-target="academics-view">ACADEMICS</a></li>
-        <li><a href="#announcements" class="nav-link" data-target="announcements-view">ANNOUNCEMENTS</a></li>
-        <li><a href="#gallery" class="nav-link" data-target="gallery-view">GALLERY</a></li>
-        <li><a href="#contact" class="nav-link" data-target="contact-view">CONTACT US</a></li>
+        <li><a href="index.html" class="nav-link active">HOME</a></li>
+        <li><a href="about.html" class="nav-link">ABOUT US</a></li>
+        <li><a href="academics.html" class="nav-link">ACADEMICS</a></li>
+        <li><a href="announcements.html" class="nav-link">ANNOUNCEMENTS</a></li>
+        <li><a href="gallery.html" class="nav-link">GALLERY</a></li>
+        <li><a href="contact.html" class="nav-link">CONTACT US</a></li>
       </ul>
     </nav>
 
-    <!-- ============================================================
-         MAIN CONTENT AREA (Hero Screen)
-         Function: Ang pangunahing lugar kung saan lumalabas ang
-         background photo ng school gate at ang lahat ng mga views.
-         ============================================================ -->
     <main class="hero-screen">
 
-      <!-- BACKGROUND IMAGE (School Gate Photo)
-           Function: Full-screen na background image ng harapan ng paaralan.
-           Naka-object-fit: cover para pumuno ng buong screen nang walang distortion. -->
       <img src="assets/school_gate_full.jpg?v=20261127_bg_blurred" alt="Doña Basilia S. Quilon Memorial High School Gate" class="bg-gate">
 
-      <!-- ==========================================================
-           HEADER SECTION (Logo + School Name)
-           Function: Ang glassmorphic (frosted glass effect) na header
-           na naglalaman ng:
-           1. School logo (overlapping sa kaliwa)
-           2. School name: "DOÑA BASILIA S. QUILON" at "MEMORIAL HIGH SCHOOL"
-           Palaging visible ito sa lahat ng views/tabs.
-           ========================================================== -->
       <div class="header-container-wrapper">
-        <!-- School Logo (Overlapping Style)
-             Function: Naka-overlap sa kaliwa ng glass header box.
-             margin-right: -48px sa CSS ang nagpapalabas sa overlap effect. -->
         <img src="assets/logo.png" alt="DBSQMHS Logo" class="school-logo-overlap">
 
-        <!-- Glass Header Box (Translucent Card)
-             Function: Ang semi-transparent na kahon sa likod ng school name.
-             Gumagamit ng backdrop-filter: blur() para sa frosted glass effect. -->
         <div class="glass-header-box">
           <div class="school-title-area">
-            <!-- School Name: 1 line sa desktop, 2 balanced lines sa mobile via span -->
             <h1 class="school-main-name">
               <span class="title-part-1">DOÑA BASILIA S. QUILON</span>
               <span class="title-part-2">MEMORIAL HIGH SCHOOL</span>
@@ -142,31 +51,14 @@
         </div>
       </div>
 
-      <!-- ==========================================================
-           VIEW 1: HOME (Welcome Section)
-           Function: Ang unang tab na lumalabas pagbukas ng website.
-           Nahahati sa dalawang bahagi:
-           - KALIWA: Welcome ribbon + welcome message text
-           - KANAN: D-B-S-Q-M-H-S core values na may circular badges
-           ========================================================== -->
       <div class="page-view active" id="home-view">
 
-        <!-- LEFT SIDE: WELCOME RIBBON + MESSAGE
-             Function: Naglalaman ng malaking "WELCOME" text at
-             isang welcome message box na nag-iintroduce sa school website. -->
         <div class="left-welcome-section">
 
-          <!-- WELCOME RIBBON
-               Function: Translucent na banner na may clip-path polygon
-               para gawing angled/pointed ang kanang dulo (ribbon shape).
-               Font: Anton, 2.7rem -->
           <div class="welcome-banner">
             <span class="welcome-text">WELCOME</span>
           </div>
 
-          <!-- WELCOME MESSAGE BOX
-               Function: Ang text description ng school website introduction.
-               Font: Open Sans / Poppins -->
           <div class="welcome-description-box">
             <p>
               <span>Hello and Welcome! Welcome to our school website! Get to know our school, explore its activities, and</span><br>
@@ -176,26 +68,14 @@
           </div>
         </div>
 
-        <!-- RIGHT SIDE: D-B-S-Q-M-H-S CORE VALUES RIBBONS
-             Function: 7 ribbon na bawat isa ay naglalaman ng:
-             - Bilog na badge na may letra (D, B, S, Q, M, H, S)
-             - Gradient ribbon na may katumbas na core value word
-             May SVG wave line sa likod na nag-coconnect ng mga badges. -->
         <div class="right-values-section">
 
-          <!-- SVG WAVE LINE
-               Function: Puting curved line na nag-coconnect visually ng mga badges.
-               Lumalabas lamang sa desktop; naka-hide sa mobile. -->
           <svg class="values-wave-line" viewBox="0 0 200 480" preserveAspectRatio="none">
             <path d="M 30,50 Q 80,180 30,260 T 40,440" fill="none" stroke="rgba(255, 255, 255, 0.85)" stroke-width="5" stroke-linecap="round" />
           </svg>
 
-          <!-- VALUES LIST
-               Function: Container ng 7 value items (D-B-S-Q-M-H-S) -->
           <div class="values-list">
 
-            <!-- VALUE ITEM: D = Discipline
-                 Structure: Circle Badge (letra) + Ribbon Box (salita) -->
             <div class="value-item">
               <div class="circle-badge">D</div>
               <div class="ribbon-box">
@@ -204,7 +84,6 @@
               </div>
             </div>
 
-            <!-- VALUE ITEM: B = Brilliance -->
             <div class="value-item">
               <div class="circle-badge">B</div>
               <div class="ribbon-box">
@@ -213,7 +92,6 @@
               </div>
             </div>
 
-            <!-- VALUE ITEM: S = Service -->
             <div class="value-item">
               <div class="circle-badge">S</div>
               <div class="ribbon-box">
@@ -222,7 +100,6 @@
               </div>
             </div>
 
-            <!-- VALUE ITEM: Q = Quality -->
             <div class="value-item">
               <div class="circle-badge">Q</div>
               <div class="ribbon-box">
@@ -231,7 +108,6 @@
               </div>
             </div>
 
-            <!-- VALUE ITEM: M = Motivation -->
             <div class="value-item">
               <div class="circle-badge">M</div>
               <div class="ribbon-box">
@@ -240,7 +116,6 @@
               </div>
             </div>
 
-            <!-- VALUE ITEM: H = Honesty -->
             <div class="value-item">
               <div class="circle-badge">H</div>
               <div class="ribbon-box">
@@ -249,7 +124,6 @@
               </div>
             </div>
 
-            <!-- VALUE ITEM: S = Success -->
             <div class="value-item">
               <div class="circle-badge">S</div>
               <div class="ribbon-box">
@@ -261,505 +135,19 @@
         </div>
       </div>
 
-      <!-- ==========================================================
-           VIEW 2: ABOUT US
-           Function: Nagpapakita ng impormasyon tungkol sa paaralan.
-           Naglalaman ng:
-           1. School Profile — Maikling paglalarawan ng DBSQMHS
-           2. Mission — Ang misyon ng DepEd at paaralan
-           3. Vision — Ang pangarap ng DepEd para sa mga Pilipino
-           4. Core Values — Maka-Diyos, Makatao, Makakalikasan, Makabansa
-           5. History — Kasaysayan ng pagkakatatag ng paaralan
-           ========================================================== -->
-      <div class="page-view" id="about-view">
-
-        <!-- ABOUT US CONTAINER CARD
-             Function: Glassmorphic na container card na may scrollable content.
-             Naka-position: absolute sa desktop, nag-aadjust sa mobile. -->
-        <div class="about-container-card">
-          <div class="about-scroll-body">
-            
-            <!-- SCHOOL PROFILE BLOCK
-                 Function: Maikling paglalarawan kung ano ang DBSQMHS -->
-            <div class="about-block profile-block">
-              <h3 class="about-section-heading">School Profile</h3>
-              <p class="profile-lead">
-                Doña Basilia S. Quilon Memorial High School is a public secondary educational institution dedicated to providing quality education, promoting academic excellence, and developing students' knowledge, skills, and values through effective teaching and learning.
-              </p>
-            </div>
-
-            <!-- MISSION & VISION 2-COLUMN GRID
-                 Function: Naka-display side-by-side ang Mission at Vision
-                 sa desktop. Sa mobile, nag-iistack vertically. -->
-            <div class="mv-grid">
-
-              <!-- MISSION BLOCK
-                   Function: Ang opisyal na misyon ng DepEd -->
-              <div class="about-block mv-block">
-                <h3 class="about-section-heading">Mission</h3>
-                <p>To protect and promote the right of every Filipino to quality, equitable, culture-based, and complete basic education where:</p>
-                <div class="plain-mission-paragraphs">
-                  <p>Students learn in a child-friendly, gender-sensitive, safe, and motivating environment.</p>
-                  <p>Teachers facilitate learning and constantly nurture every learner.</p>
-                  <p>Administrators and staff, as stewards of the institution, ensure an enabling and supportive environment for effective learning to happen.</p>
-                  <p>Family, community, and other stakeholders are actively engaged and share responsibility for developing life-long learners.</p>
-                </div>
-              </div>
-
-              <!-- VISION & CORE VALUES BLOCK
-                   Function: Ang opisyal na pangarap ng DepEd at ang 4 na Core Values -->
-              <div class="about-block mv-block">
-                <h3 class="about-section-heading">Vision</h3>
-                <p>We dream of Filipinos who passionately love their country and whose values and competencies enable them to realize their full potential and contribute meaningfully to building the nation.</p>
-                <p style="margin-top: 10px;">As a learner-centered public institution, the Department of Education continuously improves itself to better serve its stakeholders.</p>
-
-                <!-- DEPED CORE VALUES SUB-BLOCK
-                     Function: Listahan ng 4 na DepEd Core Values
-                     (plain text, walang icons ayon sa request ng user) -->
-                <div class="core-values-sub-block">
-                  <h4 class="core-values-heading">Core Values</h4>
-                  <div class="plain-core-values">
-                    <p>Maka-Diyos</p>
-                    <p>Makatao</p>
-                    <p>Makakalikasan</p>
-                    <p>Makabansa</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- HISTORY BLOCK
-                 Function: Ang buong kasaysayan ng pagkakatatag ng DBSQMHS
-                 mula sa ideya ni Mr. Edmundo B. Aladano noong 2004.
-                 May border-left: 4px solid blue para sa visual accent. -->
-            <div class="about-block history-block">
-              <h3 class="about-section-heading">HISTORY</h3>
-              <div class="history-content-text">
-                <p>
-                  It was because of the benevolence of the Quilon brothers namely: Cesar, Dr. Augusto efforts of a few head starters... this school was started.
-                </p>
-                <p>
-                  Doña Basilia S. Quilon Memorial High School (formerly Bagong Sirang High School) is an extension school of Curry High School now Altamarino-Clasio High School for the past eight school years, from 2004 to 2012. It is named after the late Doña Basilia Salva Quilon, site donor and a native of Bagong Sirang.
-                </p>
-                <p>
-                  Putting up a public secondary school in a barangay is not easy. It is hard and a challenging job which requires a combination of different virtues to anyone who is dreaming to have it. But for <strong>Mr. Edmundo B. Aladano</strong>, who wishes and aims NOTHING BUT TO HELP uplift his barangay folks who are financially unstable and less fortunate - the impossible dream of bringing education near them is NOT IMPOSSIBLE. For him it is a Godly mission. And he is right, because when he presented his idea of putting up a high school in his own barangay during the 36th Commencement Exercises of Bagong Sirang Elementary School where he was invited to speak with the late <strong>Brgy. Captain Salvador C. Borbe</strong> together with <strong>Mr. Pedro T. Bustarga</strong> the school head of Bagong Sirang Elementary School and with almost 100% parents in attendance during the said occasion all had unanimously, excitedly and happily agreed and approved his idea. Happiness and feelings of hope were seen on their faces.
-                </p>
-                <p>
-                  The incident of opening and airing the idea of putting up a high school was again repeated during the barangay assembly on May 2004 with <strong>Mayor Tomas P. Bongalonta Jr.</strong> who happened to be the guest speaker of the said assembly. Upon knowing the plan of Mr. Edmundo B. Aladano, the good Mayor immediately approved the plan of having or putting up a high school in Bagong Sirang and he also promised support upon approval by then Schools Division Superintendent <strong>Dr. Lucita L. Año</strong>.
-                </p>
-                <p>
-                  Mr. Aladano begun to visit and invite every family in Bagong Sirang including the nearby barangays whom he knew had incoming first year high school students, hence, enrolment for the school year 2004-2005 was successfully done. Thus, the birth of <strong>Doña Basilia S. Quilon Memorial High School</strong>.
-                </p>
-                <!-- Closing/Conclusion Paragraph
-                     Function: Naka-highlight na summary ng kasaysayan
-                     na may italic styling at blue left border -->
-                <p class="history-conclusion">
-                  It was through the significant efforts of these benevolent leaders that Doña Basilia S. Quilon Memorial High School has made it possible to be where it is now. Each year brings out a new phase of improvement with the thought of adhering to the vision and mission of the DepEd and always with the hope of molding the youth for the nation's progress.
-                </p>
-              </div>
-            </div>
-
-            <!-- FACULTY & STAFF BLOCK
-                 Function: Pagpapakilala sa mga guro at kawani ng DBSQMHS na may larawan at pangalan -->
-            <div class="about-block faculty-block">
-              <h3 class="about-section-heading">FACULTY & STAFF</h3>
-              <div class="faculty-grid">
-
-                <!-- 1. ALARCON, RYAN D. -->
-                <div class="faculty-card">
-                  <div class="faculty-photo-wrap">
-                    <img src="assets/faculty_ryan_alarcon.jpg?v=20261130_v2" alt="ALARCON, RYAN D." class="faculty-photo poster-trigger" data-img="assets/faculty_ryan_alarcon.jpg?v=20261130_v2">
-                  </div>
-                  <div class="faculty-info">
-                    <h4 class="faculty-name">ALARCON, RYAN D.</h4>
-                    <p class="faculty-role">Faculty & Staff</p>
-                  </div>
-                </div>
-
-                <!-- 2. ALBINO, EMIDA A. -->
-                <div class="faculty-card">
-                  <div class="faculty-photo-wrap">
-                    <img src="assets/faculty_emida_albino.jpg?v=20261130_v2" alt="ALBINO, EMIDA A." class="faculty-photo poster-trigger" data-img="assets/faculty_emida_albino.jpg?v=20261130_v2">
-                  </div>
-                  <div class="faculty-info">
-                    <h4 class="faculty-name">ALBINO, EMIDA A.</h4>
-                    <p class="faculty-role">Faculty & Staff</p>
-                  </div>
-                </div>
-
-                <!-- 3. AZAÑES, CHANTAL C. -->
-                <div class="faculty-card">
-                  <div class="faculty-photo-wrap">
-                    <img src="assets/faculty_chantal_azanes.jpg?v=20261130_v2" alt="AZAÑES, CHANTAL C." class="faculty-photo poster-trigger" data-img="assets/faculty_chantal_azanes.jpg?v=20261130_v2">
-                  </div>
-                  <div class="faculty-info">
-                    <h4 class="faculty-name">AZAÑES, CHANTAL C.</h4>
-                    <p class="faculty-role">Faculty & Staff</p>
-                  </div>
-                </div>
-
-                <!-- 4. BABELONIA, RUFA MAE D. -->
-                <div class="faculty-card">
-                  <div class="faculty-photo-wrap">
-                    <img src="assets/faculty_rufa_mae_babelonia.jpg?v=20261130_v2" alt="BABELONIA, RUFA MAE D." class="faculty-photo poster-trigger" data-img="assets/faculty_rufa_mae_babelonia.jpg?v=20261130_v2">
-                  </div>
-                  <div class="faculty-info">
-                    <h4 class="faculty-name">BABELONIA, RUFA MAE D.</h4>
-                    <p class="faculty-role">Faculty & Staff</p>
-                  </div>
-                </div>
-
-                <!-- 5. BORJA, MARLON O. -->
-                <div class="faculty-card">
-                  <div class="faculty-photo-wrap">
-                    <img src="assets/faculty_marlon_borja.jpg?v=20261130_v2" alt="BORJA, MARLON O." class="faculty-photo poster-trigger" data-img="assets/faculty_marlon_borja.jpg?v=20261130_v2">
-                  </div>
-                  <div class="faculty-info">
-                    <h4 class="faculty-name">BORJA, MARLON O.</h4>
-                    <p class="faculty-role">Faculty & Staff</p>
-                  </div>
-                </div>
-
-                <!-- 6. DASMARIÑAS, THEA T. -->
-                <div class="faculty-card">
-                  <div class="faculty-photo-wrap">
-                    <img src="assets/faculty_thea_dasmarinas.jpg?v=20261130_v2" alt="DASMARIÑAS, THEA T." class="faculty-photo poster-trigger" data-img="assets/faculty_thea_dasmarinas.jpg?v=20261130_v2">
-                  </div>
-                  <div class="faculty-info">
-                    <h4 class="faculty-name">DASMARIÑAS, THEA T.</h4>
-                    <p class="faculty-role">Faculty & Staff</p>
-                  </div>
-                </div>
-
-                <!-- 7. DINEROS, MILLANDRES JR. P. (No photo yet - placeholder) -->
-                <div class="faculty-card">
-                  <div class="faculty-photo-wrap faculty-photo-placeholder">
-                    <i class="fa-solid fa-user faculty-placeholder-icon"></i>
-                  </div>
-                  <div class="faculty-info">
-                    <h4 class="faculty-name">DINEROS, MILLANDRES JR. P.</h4>
-                    <p class="faculty-role">Faculty & Staff</p>
-                  </div>
-                </div>
-
-                <!-- 8. ESPINA, SHARMIENE MAE P. -->
-                <div class="faculty-card">
-                  <div class="faculty-photo-wrap">
-                    <img src="assets/faculty_sharmiene_mae_espina.jpg?v=20261130_v2" alt="ESPINA, SHARMIENE MAE P." class="faculty-photo poster-trigger" data-img="assets/faculty_sharmiene_mae_espina.jpg?v=20261130_v2">
-                  </div>
-                  <div class="faculty-info">
-                    <h4 class="faculty-name">ESPINA, SHARMIENE MAE P.</h4>
-                    <p class="faculty-role">Faculty & Staff</p>
-                  </div>
-                </div>
-
-                <!-- 9. ESPIÑA, JESSA C. -->
-                <div class="faculty-card">
-                  <div class="faculty-photo-wrap">
-                    <img src="assets/faculty_jessa_espina.jpg?v=20261130_v2" alt="ESPIÑA, JESSA C." class="faculty-photo poster-trigger" data-img="assets/faculty_jessa_espina.jpg?v=20261130_v2">
-                  </div>
-                  <div class="faculty-info">
-                    <h4 class="faculty-name">ESPIÑA, JESSA C.</h4>
-                    <p class="faculty-role">Faculty & Staff</p>
-                  </div>
-                </div>
-
-                <!-- 10. HERRERO, HAZEL ANNE P. -->
-                <div class="faculty-card">
-                  <div class="faculty-photo-wrap">
-                    <img src="assets/faculty_hazel_anne_herrero.jpg?v=20261130_v2" alt="HERRERO, HAZEL ANNE P." class="faculty-photo poster-trigger" data-img="assets/faculty_hazel_anne_herrero.jpg?v=20261130_v2">
-                  </div>
-                  <div class="faculty-info">
-                    <h4 class="faculty-name">HERRERO, HAZEL ANNE P.</h4>
-                    <p class="faculty-role">Faculty & Staff</p>
-                  </div>
-                </div>
-
-                <!-- 11. JIMENEZ, APRILLE ROSE I. -->
-                <div class="faculty-card">
-                  <div class="faculty-photo-wrap">
-                    <img src="assets/faculty_aprille_rose_jimenez.jpg?v=20261130_v2" alt="JIMENEZ, APRILLE ROSE I." class="faculty-photo poster-trigger" data-img="assets/faculty_aprille_rose_jimenez.jpg?v=20261130_v2">
-                  </div>
-                  <div class="faculty-info">
-                    <h4 class="faculty-name">JIMENEZ, APRILLE ROSE I.</h4>
-                    <p class="faculty-role">Faculty & Staff</p>
-                  </div>
-                </div>
-
-                <!-- 12. MARMOL, ELEANOR A. -->
-                <div class="faculty-card">
-                  <div class="faculty-photo-wrap">
-                    <img src="assets/faculty_eleanor_marmol.jpg?v=20261130_v2" alt="MARMOL, ELEANOR A." class="faculty-photo poster-trigger" data-img="assets/faculty_eleanor_marmol.jpg?v=20261130_v2">
-                  </div>
-                  <div class="faculty-info">
-                    <h4 class="faculty-name">MARMOL, ELEANOR A.</h4>
-                    <p class="faculty-role">Faculty & Staff</p>
-                  </div>
-                </div>
-
-                <!-- 13. MOJADO, CINDY L. -->
-                <div class="faculty-card">
-                  <div class="faculty-photo-wrap">
-                    <img src="assets/faculty_cindy_mojado.jpg?v=20261130_v2" alt="MOJADO, CINDY L." class="faculty-photo poster-trigger" data-img="assets/faculty_cindy_mojado.jpg?v=20261130_v2">
-                  </div>
-                  <div class="faculty-info">
-                    <h4 class="faculty-name">MOJADO, CINDY L.</h4>
-                    <p class="faculty-role">Faculty & Staff</p>
-                  </div>
-                </div>
-
-                <!-- 14. MOJAR, EDITH ABEGAIL B. -->
-                <div class="faculty-card">
-                  <div class="faculty-photo-wrap">
-                    <img src="assets/faculty_edith_abegail_mojar.jpg?v=20261130_v2" alt="MOJAR, EDITH ABEGAIL B." class="faculty-photo poster-trigger" data-img="assets/faculty_edith_abegail_mojar.jpg?v=20261130_v2">
-                  </div>
-                  <div class="faculty-info">
-                    <h4 class="faculty-name">MOJAR, EDITH ABEGAIL B.</h4>
-                    <p class="faculty-role">Faculty & Staff</p>
-                  </div>
-                </div>
-
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-
-      <!-- ==========================================================
-           VIEW 3: ANNOUNCEMENTS
-           Function: Nagpapakita ng 4 na school announcement poster
-           sa isang 2-column responsive grid.
-           Kapag ni-click ang poster, nagbubukas ang fullscreen
-           lightbox modal para mas mabasa ang text sa poster.
-           
-           Mga Poster:
-           1. ARAL Program Tutors Application (2026-2027)
-           2. Campus Journalism Blaze Liyab
-           3. SPTA/HRPT Induction Ceremony
-           4. Learners' Convergence 2026
-           ========================================================== -->
-      <div class="page-view" id="announcements-view">
-        <div class="announcements-container-card">
-          <div class="announcements-scroll-body">
-            
-            <!-- ANNOUNCEMENTS GRID (2 columns sa desktop, 1 column sa phone)
-                 Function: CSS Grid layout para aligned ang 4 na poster -->
-            <div class="announcements-posters-grid">
-
-              <!-- POSTER 1: ARAL Program Tutors Application
-                   - poster-trigger class: Ginagawa itong clickable para sa lightbox
-                   - data-img attribute: Kinukuha ng JavaScript para sa modal image src -->
-              <div class="poster-card">
-                <img src="assets/announcement_aral_tutors.jpg?v=20261126_new4" alt="Now Accepting Applications - ARAL Program Tutors 2026-2027" class="poster-card-img poster-trigger" data-img="assets/announcement_aral_tutors.jpg?v=20261126_new4">
-              </div>
-
-              <!-- POSTER 2: Campus Journalism & ARAL Program Tutors -->
-              <div class="poster-card">
-                <img src="assets/announcement_journalism.jpg?v=20261126_new4" alt="Campus Journalism Blaze Liyab & ARAL Program Tutors" class="poster-card-img poster-trigger" data-img="assets/announcement_journalism.jpg?v=20261126_new4">
-              </div>
-
-              <!-- POSTER 3: SPTA/HRPT Induction & Oath-Taking Ceremony -->
-              <div class="poster-card">
-                <img src="assets/announcement_induction.jpg?v=20261126_new4" alt="SPTA / HRPT / Academic Organization Induction Ceremony 2026" class="poster-card-img poster-trigger" data-img="assets/announcement_induction.jpg?v=20261126_new4">
-              </div>
-
-              <!-- POSTER 4: Pili East District Learners' Convergence 2026 -->
-              <div class="poster-card">
-                <img src="assets/announcement_convergence.jpg?v=20261126_new4" alt="Pili East District Learners' Convergence 2026" class="poster-card-img poster-trigger" data-img="assets/announcement_convergence.jpg?v=20261126_new4">
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-
-      <!-- ==========================================================
-           VIEW 4: GALLERY (Horizontal Image Carousel / Slider)
-           Function: Nagpapakita ng mga larawan ng tagumpay ng paaralan
-           sa pamamagitan ng isang horizontal slider/carousel.
-           May Kaliwa (<) at Kanan (>) arrow buttons at dot indicators
-           para mag-slide pakaliwa o pakanan ang mga larawan.
-           Kapag ni-click ang larawan, puwede pa ring mag-zoom sa modal.
-           
-           Mga Slide:
-           1. 207th Pili Town Fiesta & 1st CamSur Invitational Parade
-           2. Champion - Himdayog 2026 (Dancing)
-           3. Champion - World AIDS Day 2026 (Sayaw ng Pag-asa)
-           ========================================================== -->
-      <div class="page-view" id="gallery-view">
-        <div class="gallery-container-card">
-
-          <!-- GALLERY CAROUSEL WRAPPER
-               Function: Container ng buong slider (viewport + arrows + dots) -->
-          <div class="gallery-carousel" id="galleryCarousel">
-
-            <!-- PREVIOUS ARROW BUTTON (<)
-                 Function: Inililipat ang slider sa nakaraang larawan -->
-            <button class="gallery-arrow gallery-arrow-prev" id="galleryPrevBtn" aria-label="Previous Image">
-              <i class="fa-solid fa-chevron-left"></i>
-            </button>
-
-            <!-- CAROUSEL VIEWPORT
-                 Function: Itinatago (overflow: hidden) ang ibang slides
-                 para isang larawan lang ang nakikita sa screen sa bawat pagkakataon -->
-            <div class="gallery-carousel-viewport">
-
-              <!-- CAROUSEL TRACK
-                   Function: Gumagalaw pakaliwa/pakanan gamit ang translateX() sa JavaScript -->
-              <div class="gallery-carousel-track" id="galleryTrack">
-
-                <!-- SLIDE 1: 207th Pili Town Fiesta Parade Competition -->
-                <div class="gallery-slide">
-                  <div class="gallery-slide-bg" style="background-image: url('assets/gallery_parade_excellence.jpg?v=20261126_gallery');"></div>
-                  <img src="assets/gallery_parade_excellence.jpg?v=20261126_gallery" alt="A Celebration of Excellence - 207th Pili Town Fiesta Parade Competition" class="gallery-slide-img poster-trigger" data-img="assets/gallery_parade_excellence.jpg?v=20261126_gallery">
-                </div>
-
-                <!-- SLIDE 2: Champion - Himdayog 2026 Dancing Competition -->
-                <div class="gallery-slide">
-                  <div class="gallery-slide-bg" style="background-image: url('assets/gallery_himdayog_champion.jpg?v=20261126_gallery');"></div>
-                  <img src="assets/gallery_himdayog_champion.jpg?v=20261126_gallery" alt="Champion - Himdayog 2026 Municipal Inter-High School Dancing Competition" class="gallery-slide-img poster-trigger" data-img="assets/gallery_himdayog_champion.jpg?v=20261126_gallery">
-                </div>
-
-                <!-- SLIDE 3: Champion - World AIDS Day 2026 Sayaw ng Pag-asa -->
-                <div class="gallery-slide">
-                  <div class="gallery-slide-bg" style="background-image: url('assets/gallery_sayaw_pagasa_champion.jpg?v=20261126_gallery');"></div>
-                  <img src="assets/gallery_sayaw_pagasa_champion.jpg?v=20261126_gallery" alt="Champion - World AIDS Day 2026 Sayaw ng Pag-asa" class="gallery-slide-img poster-trigger" data-img="assets/gallery_sayaw_pagasa_champion.jpg?v=20261126_gallery">
-                </div>
-
-              </div>
-            </div>
-
-            <!-- NEXT ARROW BUTTON (>)
-                 Function: Inililipat ang slider sa susunod na larawan -->
-            <button class="gallery-arrow gallery-arrow-next" id="galleryNextBtn" aria-label="Next Image">
-              <i class="fa-solid fa-chevron-right"></i>
-            </button>
-
-            <!-- SLIDE INDICATOR DOTS
-                 Function: Nagpapakita kung pang-ilang slide ang kasalukuyang nakikita
-                 at puwedeng i-click para direktang tumalon sa slide -->
-            <div class="gallery-dots" id="galleryDots">
-              <button class="gallery-dot active" data-slide="0" aria-label="Slide 1"></button>
-              <button class="gallery-dot" data-slide="1" aria-label="Slide 2"></button>
-              <button class="gallery-dot" data-slide="2" aria-label="Slide 3"></button>
-            </div>
-
-          </div>
-        </div>
-      </div>
-
-      <!-- ==========================================================
-           VIEW 5: CONTACT US
-           Function: Nagpapakita ng 3 opisyal na contact information
-           ng paaralan sa compact na card format.
-           
-           CONTACTS (from user):
-           1. School Address: Bagong Sirang, Pili Camarines Sur
-           2. Email: 309719@deped.gov.ph
-           3. Facebook Page: Doña Basilia S. Quilon Memorial High School - 309719
-           
-           WALANG send message form — per request ng user.
-           ========================================================== -->
-      <div class="page-view" id="contact-view">
-
-        <!-- CONTACT CONTAINER CARD
-             Function: Compact na glassmorphic card (max-width: 560px)
-             na naka-centered sa screen -->
-        <div class="contact-container-card">
-          <div class="contact-scroll-body">
-            
-            <!-- CONTACT CARD SIMPLE
-                 Function: Ang simple na wrapper ng 3 contact items.
-                 Walang form, walang extra sections — contacts lang. -->
-            <div class="contact-card-simple">
-
-              <!-- CONTACTS HEADING
-                   Font: Anton -->
-              <h3 class="contact-section-heading">CONTACTS</h3>
-
-              <!-- CONTACT CARDS STACK
-                   Function: Vertical stack ng 3 info cards -->
-              <div class="contact-cards-stack">
-
-                <!-- CONTACT INFO CARD 1: School Address
-                     Icon: fa-location-dot (📍 pin marker)
-                     Function: Ipinapakita ang physical address ng paaralan -->
-                <div class="c-info-card">
-                  <div class="c-card-icon"><i class="fa-solid fa-location-dot"></i></div>
-                  <div class="c-card-content">
-                    <span class="c-label">School Address:</span>
-                    <strong class="c-value">Bagong Sirang, Pili Camarines Sur</strong>
-                  </div>
-                </div>
-
-                <!-- CONTACT INFO CARD 2: Email Address
-                     Icon: fa-envelope (✉️ mail icon)
-                     Function: Clickable mailto link na magbubukas ng email client -->
-                <div class="c-info-card">
-                  <div class="c-card-icon"><i class="fa-solid fa-envelope"></i></div>
-                  <div class="c-card-content">
-                    <span class="c-label">Email:</span>
-                    <a href="mailto:309719@deped.gov.ph" class="c-link">309719@deped.gov.ph</a>
-                  </div>
-                </div>
-
-                <!-- CONTACT INFO CARD 3: Facebook Page
-                     Icon: fa-facebook-f (📘 FB logo, puti sa blue circle)
-                     Function: Clickable link papunta sa opisyal na FB page ng DBSQMHS
-                     target="_blank": Nagbubukas sa bagong tab
-                     rel="noopener": Security measure para sa external links -->
-                <div class="c-info-card">
-                  <div class="c-card-icon fb-icon"><i class="fa-brands fa-facebook-f"></i></div>
-                  <div class="c-card-content">
-                    <span class="c-label">Facebook Page:</span>
-                    <a href="https://www.facebook.com/DBSQMHS309719" target="_blank" rel="noopener" class="c-link">Doña Basilia S. Quilon Memorial High School - 309719</a>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-
     </main>
   </div>
 
-  <!-- ==============================================================
-       POSTER LIGHTBOX MODAL (Fullscreen Popup)
-       Function: Kapag ni-click ang isang announcement poster,
-       nagbubukas ang isang fullscreen dark overlay na may
-       pinalaking kopya ng poster para mas mabasa.
-       
-       Puwedeng isara sa 3 paraan:
-       1. Pindutin ang X button (Close)
-       2. I-click ang madilim na background sa labas
-       3. Pindutin ang Escape key sa keyboard
-       ============================================================== -->
   <div class="poster-modal-overlay" id="posterModal">
     <div class="poster-modal-box">
-      <!-- CLOSE BUTTON (X)
-           Function: Isinasara ang modal popup -->
       <button class="modal-close-btn" id="closePosterModal" aria-label="Close Poster">&times;</button>
 
-      <!-- MODAL IMAGE CONTAINER
-           Function: Nagha-hold ng pinalaking poster image -->
       <div class="poster-modal-img-wrap">
         <img src="assets/announcement_convergence.jpg" alt="Announcement Poster" id="modalPosterImg">
       </div>
     </div>
   </div>
 
-  <!-- ==============================================================
-       JAVASCRIPT FILE
-       Function: Nagpapatakbo ng lahat ng interactive features:
-       1. SPA View Switching (tab navigation)
-       2. Mobile hamburger menu toggle
-       3. Poster lightbox modal open/close
-       4. Keyboard accessibility (Escape key)
-       ?v= parameter: Cache buster
-       ============================================================== -->
-  <script src="script.js?v=20261126_gallery_slider"></script>
+  <script src="script.js?v=20261201_multipage"></script>
 </body>
 </html>

@@ -2043,6 +2043,19 @@ html, body {
   .about-scroll-body {
     padding: 14px !important;
   }
+
+  .about-section-heading {
+    font-size: 1.1rem !important;
+  }
+
+  .academics-level-title {
+    font-size: 0.98rem !important;
+  }
+
+  .academics-bullet-list {
+    font-size: 0.88rem !important;
+    padding-left: 16px !important;
+  }
 }
 
 /* --- SHORT VIEWPORT / HEAVY ZOOM SAFETY (Desktop height <= 470px) --- */
